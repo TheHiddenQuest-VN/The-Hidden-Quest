@@ -37,7 +37,6 @@ views:
       property: level
       direction: ASC
     order:
-      - title
       - player
       - duration
       - tags
