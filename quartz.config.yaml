@@ -277,14 +277,6 @@ plugins:
     enabled: true
     options: {}
     order: 10
-  - source: github:satche/quartz-navbar
-    enabled: false
-    options:
-      links:
-        - label: Home
-          href: /The-Hidden-Quest
-        - label: Danh Sách Game
-          href: /The-Hidden-Quest/danh-sách-game
 layout:
   groups:
     toolbar:
