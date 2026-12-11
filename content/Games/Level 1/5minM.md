@@ -1,0 +1,70 @@
+---
+publish: true
+title: 5-Minute Mystery
+created: 2026-12-11T12:27
+modified: 2026-12-11T12:59
+cssclasses:
+  - clear-hr
+---
+
+
+# **Preview**
+
+> [!infobox|no-i n-th txt-c]
+>| cover-img                                                                                                                                               |
+>| ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+>| ![](https://cf.geekdo-images.com/lVXcyP_YIcG4EtzjAQXIVg__itemrep@2x/img/VmPxEUQoIYSqdX6fXGdSpeMRm1c=/fit-in/492x600/filters:strip_icc()/pic9745239.png) |
+>
+>
+> # **Chi Tiết**
+>- **Cấp Độ**: 1
+>
+>
+>- **Người Chơi**: \-
+>
+>
+>- **Thời Lượng**: \- Phút
+>
+>
+> # **Thể Loại**
+>- \-
+>
+
+>[!blank|center]
+>- \-
+>
+>
+>- \-
+>
+>
+>- \-
+>
+
+---
+# ***Giới Thiệu***
+
+
+
+# ***Luật Chơi***
+
+- [Luật Chơi của 5-Minute Mystery](\-)
+
+
+# ***Bản Mở Rộng***
+
+| Ảnh Bìa | Tên |
+| ------- | --- |
+
+
+# ***Liên Quan***
+
+| Ảnh Bìa                                                                                                                                              | Tên                                          |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- |
+| ![](https://cf.geekdo-images.com/uR7RqGbua7h_Z74fmz_-ng__itemrep/img/RNSZNm6jje9ttQI59g6yzB5nBug=/fit-in/246x300/filters:strip_icc()/pic9630053.jpg) | [[Games/Level 1/5minD.md\|5-Minute Dungeon]] |
+
+
+---
+> [!statblocks|left wfull txt-c]
+>  📍 Địa chỉ: 116A Phạm Phú Thứ, phường Bình Tiên, tp. HCM
+> ⏰ Hoạt Động: 10:00 - 22:00
+> ☎️ Số Điện Thoại: 0773654204
