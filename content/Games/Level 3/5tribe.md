@@ -2,7 +2,7 @@
 publish: true
 title: "Five Tribes: The Djinns Of Naqala"
 created: 2026-12-11T12:29
-modified: 2026-12-11T12:59
+modified: 2026-12-11T14:15
 cssclasses:
   - clear-hr
 ---
@@ -33,13 +33,13 @@ cssclasses:
 >
 
 >[!blank|center]
->- \-
+>- ![](https://cf.geekdo-images.com/RC388_XdXKC5AW3P-Sr9KQ__imagepage/img/4zyY-e_DTeZ9qRfy0e5hGc1FnYo=/fit-in/900x600/filters:no_upscale():strip_icc()/pic2762997.jpg)
 >
 >
->- \-
+>- ![](https://cf.geekdo-images.com/2nvSbm7o54x9vpFO7PXq5w__imagepage/img/q-IPHEW4Osp-8aPepPgiAJci3_c=/fit-in/900x600/filters:no_upscale():strip_icc()/pic2763001.jpg)
 >
 >
->- \-
+>- ![](https://cf.geekdo-images.com/uKkX1V9RcAowxb2cVwuJOg__imagepage/img/X3_ME8PTZdeLp-MCp4C18_OlOj8=/fit-in/900x600/filters:no_upscale():strip_icc()/pic2207278.jpg)
 >
 
 ---

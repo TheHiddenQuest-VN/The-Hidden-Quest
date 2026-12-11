@@ -2,7 +2,7 @@
 publish: true
 title: 5-Minute Mystery
 created: 2026-12-11T12:27
-modified: 2026-12-11T12:59
+modified: 2026-12-11T14:15
 cssclasses:
   - clear-hr
 ---
@@ -31,13 +31,13 @@ cssclasses:
 >
 
 >[!blank|center]
->- \-
+>- ![](https://cf.geekdo-images.com/-vXiqaHgm4mukkLFEwJvVw__imagepage/img/v_8yqW5AYXW8AL5WtcPod_3Ccm8=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6705189.jpg)
 >
 >
->- \-
+>- ![](https://cf.geekdo-images.com/ueQ8p-rtXVtIXwsLXxGUew__imagepage/img/o-gbemyD5hy9D69K5YEcZuxsFFU=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6705186.jpg)
 >
 >
->- \-
+>- ![](https://cf.geekdo-images.com/2Z75dgdNx2lYRdyH5qt5rg__imagepage/img/s3eXVpuSi1OgadjXGCZw_uTQ-gY=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6705187.jpg)
 >
 
 ---

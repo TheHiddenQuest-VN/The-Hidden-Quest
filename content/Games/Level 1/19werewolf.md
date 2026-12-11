@@ -2,7 +2,7 @@
 publish: true
 title: One Night Ultimate Werewolf
 created: 2026-12-11T12:27
-modified: 2026-12-11T13:00
+modified: 2026-12-11T14:18
 cssclasses:
   - clear-hr
 ---
@@ -31,13 +31,13 @@ cssclasses:
 >
 
 >[!blank|center]
->- \-
+>- ![](https://cf.geekdo-images.com/kgc_i_FLGhdvTf-ZDuyZvQ__imagepage/img/3XCHbnf2YuGq2UIlb8Hr0APT1vs=/fit-in/900x600/filters:no_upscale():strip_icc()/pic1828166.jpg)
 >
 >
->- \-
+>- ![](https://cf.geekdo-images.com/rHD9EgMryPtxc7p1PRGL1g__imagepage@2x/img/Lc2LRg6n5jLIxD1K5B0bW9T4jnU=/fit-in/1800x1200/filters:strip_icc()/pic2088710.jpg)
 >
 >
->- \-
+>- ![](https://cf.geekdo-images.com/rDUhQOU-KxQdKwzmdjGm_w__imagepage/img/e44TwAw1SLaC8IHeH0casMe4xh4=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6473748.jpg)
 >
 
 ---

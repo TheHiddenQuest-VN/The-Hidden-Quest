@@ -2,7 +2,7 @@
 publish: true
 title: 5-Minute Dungeon
 created: 2026-12-11T12:27
-modified: 2026-12-11T12:59
+modified: 2026-12-11T14:15
 cssclasses:
   - clear-hr
 ---
@@ -31,13 +31,13 @@ cssclasses:
 >
 
 >[!blank|center]
->- \-
+>- ![](15minD.png)
 >
 >
->- \-
+>- ![](25minD.png)
 >
 >
->- \-
+>- ![](35minD.png)
 >
 
 ---

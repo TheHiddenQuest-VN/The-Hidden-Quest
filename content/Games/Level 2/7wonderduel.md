@@ -2,7 +2,7 @@
 publish: true
 title: 7 Wonders Duel
 created: 2026-12-11T12:28
-modified: 2026-12-11T12:59
+modified: 2026-12-11T14:15
 cssclasses:
   - clear-hr
 ---
@@ -31,13 +31,13 @@ cssclasses:
 >
 
 >[!blank|center]
->- \-
+>- ![](17wonderduel.png)
 >
 >
->- \-
+>- ![](27wonderduel.png)
 >
 >
->- \-
+>- ![](37wonderduel.png)
 >
 
 ---
