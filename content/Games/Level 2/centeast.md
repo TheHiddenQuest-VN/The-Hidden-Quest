@@ -3,8 +3,19 @@ publish: true
 title: "Century: Eastern Wonders"
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:56.386Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: century
+cover-img: "![](https://cf.geekdo-images.com/l1xKAcYniMJQNq60H5DdEA__itemrep@2x/img/OZg8k8BM_6MGz0-jg86q4rW6wUg=/fit-in/492x600/filters:strip_icc()/pic3898507.jpg)"
+img1: "![](https://cf.geekdo-images.com/-zoWj6vwH_9HOablxvN1aQ__imagepage@2x/img/zOTvQ99AqIDmBhQhDsUH_F9r3bU=/fit-in/1800x1200/filters:strip_icc()/pic4214898.jpg)"
+img2: "![](https://cf.geekdo-images.com/NVZUUDdEeZxyAFyFVbu8MA__imagepage/img/S0or7ZxGmoWvmNzySMHcuoeYnzc=/fit-in/900x600/filters:no_upscale():strip_icc()/pic3898511.jpg)"
+img3: "![](https://cf.geekdo-images.com/V05xTRHY89-e1hSLqBP5bQ__imagepage@2x/img/K-gXeIegamkSld7lRSYnghD9GXw=/fit-in/1800x1200/filters:strip_icc()/pic4083773.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

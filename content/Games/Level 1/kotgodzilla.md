@@ -3,8 +3,19 @@ publish: true
 title: "King Of Tokyo: Godzilla"
 created: 2026-12-11T12:27
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:39.417Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: kingtokyo
+cover-img: "![](https://cf.geekdo-images.com/Yo5tR3aWzRRCM7dGrEq6IQ__itemrep@2x/img/HAGQtUbkSyITxOoTasdpt3c-DwU=/fit-in/492x600/filters:strip_icc()/pic9390673.png)"
+img1: "![](1kotgodzilla.png)"
+img2: "![](2kotgodzilla.png)"
+img3: "![](3kotgodzilla.png)"
+rulebook:
+level: 1
+player:
+duration:
+tags:
 ---
 
 

@@ -3,8 +3,19 @@ publish: true
 title: Dead Of Winter The Long Night
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:33.913Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: deadwinter
+cover-img: "![](https://cf.geekdo-images.com/wpWzYeX4dg5TgNdR9OsxAg__itemrep@2x/img/fKRTzqk96faBXq6JFY43zyc2_Yc=/fit-in/492x600/filters:strip_icc()/pic2906832.jpg)"
+img1: "![](https://cf.geekdo-images.com/HNxL4-Fj4mSQxCtDn3jTGg__imagepage@2x/img/9Rg19orlmyFM5iwXT3lTtKromhw=/fit-in/1800x1200/filters:strip_icc()/pic4323096.jpg)"
+img2: "![](https://cf.geekdo-images.com/EYMZIU0nRcPkRaAZJ_HnpQ__imagepage@2x/img/zIxBLk4Llz5eDn7Y92zTSdO7iB8=/fit-in/1800x1200/filters:strip_icc()/pic9489373.jpg)"
+img3: "![](https://cf.geekdo-images.com/7USJlNVPCnUxVvVJP2Gemw__imagepage@2x/img/N1TX_drJSLtCcwOrQBYRULQ26ps=/fit-in/1800x1200/filters:strip_icc()/pic3094166.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

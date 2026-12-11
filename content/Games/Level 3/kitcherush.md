@@ -3,8 +3,19 @@ publish: true
 title: Kitchen Rush
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:40.907Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: kitcherush
+cover-img: "![](https://cf.geekdo-images.com/kE0C-vBrqQ1w4j_P2sqb8g__itemrep@2x/img/KuBjIihlhgDpfc35-WcWGOPlPLw=/fit-in/492x600/filters:strip_icc()/pic4906385.jpg)"
+img1: "![](https://cf.geekdo-images.com/BpAvidwxUOq_2UmJBladnQ__imagepage@2x/img/r3K_Q71BS1-REAY7HRfaYj1Cv1k=/fit-in/1800x1200/filters:strip_icc()/pic4930630.jpg)"
+img2: "![](https://cf.geekdo-images.com/EEl9N1P50m53UiKakFi0TQ__imagepage@2x/img/VnYqsNEzwQRiEGZ321ctnONM588=/fit-in/1800x1200/filters:strip_icc()/pic5707596.jpg)"
+img3: "![](https://cf.geekdo-images.com/IrCYfKoyqFEKFT4dgdmYXw__imagepage@2x/img/6qpyHHCwO_lDqpKKdjf8YYIey-o=/fit-in/1800x1200/filters:strip_icc()/pic5707595.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

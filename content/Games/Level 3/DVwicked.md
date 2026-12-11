@@ -3,8 +3,19 @@ publish: true
 title: "Disney Villainous: Wicked To The Core"
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:33.924Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: villainous
+cover-img: "![](https://cf.geekdo-images.com/StWdDnw-pdafavsxZHEc-Q__itemrep@2x/img/3TC-UjoUuBSQGXS6U2BZtiKquAw=/fit-in/492x600/filters:strip_icc()/pic4559890.jpg)"
+img1: "![](https://cf.geekdo-images.com/zD4lT7dPWQGSRx3NzhPocQ__imagepage/img/LteLSxUX5qu5NaFi661CA0916Y4=/fit-in/900x600/filters:no_upscale():strip_icc()/pic4559892.jpg)"
+img2: "![](https://cf.geekdo-images.com/2Q5sySWaKDf5YTCkx8dslw__imagepage/img/iXeyx50R0ZkX5J-l1YqkVaykFVo=/fit-in/900x600/filters:no_upscale():strip_icc()/pic9224744.jpg)"
+img3: "![](https://cf.geekdo-images.com/5NiYNVr10P86ho1PFI4whw__imagepage@2x/img/bN25xyzMkvnBZSUX7kxHOKzBGiY=/fit-in/1800x1200/filters:strip_icc()/pic6375253.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

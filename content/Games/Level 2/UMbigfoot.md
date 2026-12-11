@@ -3,8 +3,19 @@ publish: true
 title: "Unmatched: Robin Hood Vs. Bigfoot"
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:24.200Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: unmatch
+cover-img: "![](https://cf.geekdo-images.com/5Fr8QPIazZRgEMnN2bwJ0g__itemrep@2x/img/-FpyDyX1iino4iGX6YQIMhhuOLY=/fit-in/492x600/filters:strip_icc()/pic4621589.jpg)"
+img1: "![](https://cf.geekdo-images.com/uHqu0O-v7pQ2zap3vXhsmQ__imagepage@2x/img/gRY2xTRfl5YWX0ZjtAibzN-ikdQ=/fit-in/1800x1200/filters:strip_icc()/pic6584219.jpg)"
+img2: "![](https://cf.geekdo-images.com/6xrt56jVIHs0B_puEV9SUw__imagepage@2x/img/qrahCZdQgw7gdQCD57sjLx8V1Fo=/fit-in/1800x1200/filters:strip_icc()/pic6607031.jpg)"
+img3: "![](https://cf.geekdo-images.com/_IFPJ4DpXu0N3jVzjLnmsA__imagepage@2x/img/Yqg-bATNETMLnedcixeGkOOhnCY=/fit-in/1800x1200/filters:strip_icc()/pic6607033.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

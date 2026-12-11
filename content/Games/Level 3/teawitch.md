@@ -3,8 +3,19 @@ publish: true
 title: Tea Witches
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:48.193Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: teawitch
+cover-img: "![](https://cf.geekdo-images.com/7QDBki1CWfkyNgnkxLXrGA__itemrep@2x/img/JXNnnbjee6d8gQtB3SjpSyHZPi8=/fit-in/492x600/filters:strip_icc()/pic8366420.png)"
+img1: "![](https://cf.geekdo-images.com/7uJiSRCogEXLPGJfO8t83Q__imagepage@2x/img/H6M4PW_GbxlC501KSmcFgwjSGyM=/fit-in/1800x1200/filters:strip_icc()/pic8968906.jpg)"
+img2: "![](https://cf.geekdo-images.com/tQdu-kZEfkXWLeKsUksP3Q__imagepage@2x/img/lv1pg8Nm3an_N6Yql3ED3x88XtY=/fit-in/1800x1200/filters:strip_icc()/pic8968896.jpg)"
+img3: "![](https://cf.geekdo-images.com/b29hkUMVBKwM_VhPim0OHg__imagepage@2x/img/u5IQd6f9WPlpODYtCxH1jqAifOM=/fit-in/1800x1200/filters:strip_icc()/pic8968886.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

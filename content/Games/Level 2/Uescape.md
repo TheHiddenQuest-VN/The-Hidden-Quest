@@ -3,8 +3,19 @@ publish: true
 title: "Unlock!: Escape Adventures"
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:22.399Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: unlock
+cover-img: "![](https://cf.geekdo-images.com/h8K_nTemD6bmydT0akChZw__itemrep@2x/img/R2QHvgCc8D_4-PbeQHCqnD2foPU=/fit-in/492x600/filters:strip_icc()/pic3348790.jpg)"
+img1: "![](https://cf.geekdo-images.com/e0oZKb4aCE7F3naeFdjh1g__imagepage@2x/img/Z_ChZU72jgH1huVlvOnn9sXvU28=/fit-in/1800x1200/filters:strip_icc()/pic9106630.jpg)"
+img2: "![](https://cf.geekdo-images.com/HGEBUFePhELGXKjTqICsCw__imagepage/img/pHByEsSxNS8dtepaXQWld-A-mDM=/fit-in/900x600/filters:no_upscale():strip_icc()/pic3301603.png)"
+img3: "![](https://cf.geekdo-images.com/DfFiuOj0Y8s-Zle_aJQ9Rg__imagepage@2x/img/RH8SV4nqPN_jl5uzDB3VGUc5a3g=/fit-in/1800x1200/filters:strip_icc()/pic3348792.png)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

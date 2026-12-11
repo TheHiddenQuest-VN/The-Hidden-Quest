@@ -3,8 +3,19 @@ publish: true
 title: Coffee Rush
 created: 2026-12-11T12:27
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:30.818Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: coffeerush
+cover-img: "![](https://cf.geekdo-images.com/LdK5ItPPwIHKUITxh3vqxA__itemrep@2x/img/QqAIm9UFLNJXbf3L50-3kWnNpRU=/fit-in/492x600/filters:strip_icc()/pic7275386.jpg)"
+img1: "![](https://cf.geekdo-images.com/eq6745sNfw72rrzBPgEavA__imagepage@2x/img/b0tZbnPVcXuS3i2iNCI8MMDCG6s=/fit-in/1800x1200/filters:strip_icc()/pic8774949.jpg)"
+img2: "![](https://cf.geekdo-images.com/Mv_ESj0KegUmyK7qGvY5Ww__imagepage@2x/img/aMQylea_zf4ch-s5LelDb8l4Wiw=/fit-in/1800x1200/filters:strip_icc()/pic8306294.jpg)"
+img3: "![](https://cf.geekdo-images.com/YkOlVVe50UG_z6EAACawhw__imagepage@2x/img/Ky5o4Fbb5DuAWD7zkhTv5SZYHII=/fit-in/1800x1200/filters:strip_icc()/pic8774947.jpg)"
+rulebook:
+level: 1
+player:
+duration:
+tags:
 ---
 
 

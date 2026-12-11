@@ -3,8 +3,19 @@ publish: true
 title: Dragon Castle
 created: 2026-12-11T12:27
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:32.729Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: dracastle
+cover-img: "![](https://cf.geekdo-images.com/LvBG5jXW8ZFyllrbyJme-A__itemrep@2x/img/XyOyVeip4IZk5fUSl9fLCt1baTE=/fit-in/492x600/filters:strip_icc()/pic3683059.png)"
+img1: "![](1dracastle.png)"
+img2: "![](2dracastle.png)"
+img3: "![](3dracastle.png)"
+rulebook:
+level: 1
+player:
+duration:
+tags:
 ---
 
 

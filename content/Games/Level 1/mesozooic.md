@@ -3,8 +3,19 @@ publish: true
 title: Mesozooic
 created: 2026-12-11T12:27
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:41.099Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: mesozooic
+cover-img: "![](https://cf.geekdo-images.com/GbijW6CEkXT1bIWOpbSO4g__itemrep@2x/img/Rr9aEeI0QiKoNM6IWfawweneKEc=/fit-in/492x600/filters:strip_icc()/pic4230404.jpg)"
+img1: "![](https://cf.geekdo-images.com/Deu4cOgMJTgVDP8kjuavHA__imagepage@2x/img/Q-iw7MleYv0ttFjsJdxL839uxQs=/fit-in/1800x1200/filters:strip_icc()/pic4889529.jpg)"
+img2: "![](https://cf.geekdo-images.com/Aml81KyTxwbvvX7IprDh6w__imagepage@2x/img/j2FnrDBcnt304Qqym6vwu6bZTRU=/fit-in/1800x1200/filters:strip_icc()/pic4889526.jpg)"
+img3: "![](https://cf.geekdo-images.com/o53KRCtOHnlhfNffzhon_A__imagepage@2x/img/vyVAp9xWsQIvjkeSoqsufQRf298=/fit-in/1800x1200/filters:strip_icc()/pic4889527.jpg)"
+rulebook:
+level: 1
+player:
+duration:
+tags:
 ---
 
 

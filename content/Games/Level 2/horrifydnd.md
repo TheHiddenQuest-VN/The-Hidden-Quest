@@ -3,8 +3,19 @@ publish: true
 title: "Horrified: Dungeons & Dragons"
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:07.388Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: horrify
+cover-img: "![](https://cf.geekdo-images.com/Drv6TfMDsEfjbau5ycKd7g__itemrep/img/FXzkMjtr_iNE3ekvpkXYQXL1LJA=/fit-in/246x300/filters:strip_icc()/pic8718235.jpg)"
+img1: "![](https://cf.geekdo-images.com/Qvs-3aSg44F67Un4vsbTsQ__imagepage/img/TnJktch6BPu9GYKxxNYXNc6y2L0=/fit-in/900x600/filters:no_upscale():strip_icc()/pic9076037.jpg)"
+img2: "![](https://cf.geekdo-images.com/oI8tXQevyHgrd3LtSrpHUQ__imagepage/img/69d10LgyxDlJi333NfX0xTTdoJk=/fit-in/900x600/filters:no_upscale():strip_icc()/pic8981522.png)"
+img3: "![](https://cf.geekdo-images.com/RzdaO0EDDFyxJ98EZO-_1w__imagepage/img/pBNACYWzaU-sGLaV_3f3JI-rYmo=/fit-in/900x600/filters:no_upscale():strip_icc()/pic8987132.png)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

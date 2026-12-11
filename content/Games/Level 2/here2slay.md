@@ -3,8 +3,19 @@ publish: true
 title: Here To Slay
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:05.047Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: here2
+cover-img: "![](https://cf.geekdo-images.com/ozUv3be9fcf28tJk30bNow__itemrep/img/qxn5NdQ85BjgM1xgDkfx33-IUYk=/fit-in/246x300/filters:strip_icc()/pic5181432.jpg)"
+img1: "![](https://cf.geekdo-images.com/KKfqZaFLjQHDaiYMbqIhRQ__imagepage/img/DNj8_1QCZgDQh512Oqh2KEAw6h0=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6210794.jpg)"
+img2: "![](https://cf.geekdo-images.com/MDdBeUxmrgE2m-MltJTrHQ__imagepage/img/Ot-3bl6PFbMkc6IUGB1WOvu-jB8=/fit-in/900x600/filters:no_upscale():strip_icc()/pic8669454.jpg)"
+img3: "![](https://cf.geekdo-images.com/3uoyx1gn8m10Dg7ZnHyQBA__imagepage/img/aqu-3cDgNndDx6mGRQByb1kCBfQ=/fit-in/900x600/filters:no_upscale():strip_icc()/pic5628775.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

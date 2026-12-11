@@ -3,8 +3,19 @@ publish: true
 title: Amun-Re
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:29.953Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: amunre
+cover-img: "![](https://cf.geekdo-images.com/BRmAWKR64QK5zy6O4j57Ow__itemrep@2x/img/RVQXqWC-_1ISMaLLn7_1AuIC6d4=/fit-in/492x600/filters:strip_icc()/pic6618691.png)"
+img1: "![](https://cf.geekdo-images.com/XNcly1DlBok3cH6JrGv0lA__imagepage@2x/img/mSjOalU3ZghBi-N5fb_ID0v2Wik=/fit-in/1800x1200/filters:strip_icc()/pic7798601.jpg)"
+img2: "![](https://cf.geekdo-images.com/HB-Z4ZQQhG3bi2sFUdbeVQ__imagepage@2x/img/BxASurbudWKSY_aPOxuaqnll_2c=/fit-in/1800x1200/filters:strip_icc()/pic7667236.jpg)"
+img3: "![](https://cf.geekdo-images.com/MbkDlEkLzMiCScdMqtCHdg__imagepage@2x/img/O-rESzftW3n7_q0JXCFIsoNyj_o=/fit-in/1800x1200/filters:strip_icc()/pic8132915.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

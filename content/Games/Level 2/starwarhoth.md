@@ -3,8 +3,19 @@ publish: true
 title: "Star Wars: Battle Of Hoth"
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:20.755Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: starwar
+cover-img: "![](https://cf.geekdo-images.com/C-nkGn4bUYSSJjf0J9uqyg__itemrep@2x/img/v8-6k9W7Vee4idRMdHv2WSy_p70=/fit-in/492x600/filters:strip_icc()/pic8833062.png)"
+img1: "![](https://cf.geekdo-images.com/Kv9xB0a6RaPi9XzMvCHssA__imagepage@2x/img/mxNKcfoyaBpHum3di_5mCmVs8ng=/fit-in/1800x1200/filters:strip_icc()/pic8833063.png)"
+img2: "![](https://cf.geekdo-images.com/j3nCB6uVwXjGCr3LB1XclQ__imagepage@2x/img/NOrqvD_p2f06kHcgMXCi-CAu3fE=/fit-in/1800x1200/filters:strip_icc()/pic8911844.jpg)"
+img3: "![](https://cf.geekdo-images.com/76n1YyQbf4Bc7-PkUOdgNQ__imagepage@2x/img/HP2TbdLS9UIB5t5kC8b7wLbBquY=/fit-in/1800x1200/filters:strip_icc()/pic8838208.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

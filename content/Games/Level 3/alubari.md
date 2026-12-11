@@ -3,8 +3,19 @@ publish: true
 title: "Alubari: A Nice Cup Of Tea"
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:29.951Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: alubari
+cover-img: "![](https://cf.geekdo-images.com/_1-7QfNv7_22GTEEo4bEEg__itemrep/img/Edp9fe4eT5UlPjmXh6-VJ6i1rAk=/fit-in/246x300/filters:strip_icc()/pic4949326.jpg)"
+img1: "![](https://cf.geekdo-images.com/eLnKyQmxBXuRYflJYt70kg__imagepage@2x/img/Q8ZXgbDxG-Tu5fuYXtNTjDnk_GE=/fit-in/1800x1200/filters:strip_icc()/pic4388796.jpg)"
+img2: "![](https://cf.geekdo-images.com/ExgoVIHXpDnoUfRAecpdCQ__imagepage@2x/img/yEqH4o02fCmK4cYeixIvyMhuLg8=/fit-in/1800x1200/filters:strip_icc()/pic4021192.jpg)"
+img3: "![](https://cf.geekdo-images.com/U3c4ZFUDliiTdtBlpwz2GQ__imagepage@2x/img/0SMQ9EjQdlz5fKjIt5Ql8xaR8_Q=/fit-in/1800x1200/filters:strip_icc()/pic5493269.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

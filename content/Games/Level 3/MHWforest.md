@@ -3,8 +3,19 @@ publish: true
 title: "Monster Hunter World: The Board Game - Ancient Forest"
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:43.967Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: monhunt
+cover-img: "![](https://cf.geekdo-images.com/SzIZdBmAMumcIwY7Skh4GA__itemrep@2x/img/yNHRAxtppsy0Vv7ChpTHYQlMPNM=/fit-in/492x600/filters:strip_icc()/pic7462501.png)"
+img1: "![](https://cf.geekdo-images.com/6HyWuX4ldtxgZqh02GToLw__imagepage@2x/img/lkV743TqYhWateoG_bQgI4QTPG8=/fit-in/1800x1200/filters:strip_icc()/pic7411556.jpg)"
+img2: "![](https://cf.geekdo-images.com/LNXju9UUWVr-x2hqKFYblw__imagepage@2x/img/Kqez-FN_-Eh00WZ81fuqp3yP2O4=/fit-in/1800x1200/filters:strip_icc()/pic9768046.jpg)"
+img3: "![](https://cf.geekdo-images.com/LNXju9UUWVr-x2hqKFYblw__imagepage@2x/img/Kqez-FN_-Eh00WZ81fuqp3yP2O4=/fit-in/1800x1200/filters:strip_icc()/pic9768046.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

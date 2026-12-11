@@ -3,8 +3,19 @@ publish: true
 title: Mint Cooperative
 created: 2026-12-11T12:27
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:41.102Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: mint
+cover-img: "![](https://cf.geekdo-images.com/d3x-RspmYsBPTG5rQFku_g__small@2x/img/DyHeRcTHJHzOGdCNvyQ0nqpg7-w=/fit-in/400x300/filters:strip_icc()/pic6267563.jpg)"
+img1: "![](https://cf.geekdo-images.com/_YuDwXQHyy96s01CjZlmoA__imagepage@2x/img/tSCrSEVkBsFPuZh23br-Dn0g7Qo=/fit-in/1800x1200/filters:strip_icc()/pic6583104.jpg)"
+img2: "![](https://cf.geekdo-images.com/9p4KJc44QxplZyvl-ysIzg__imagepage@2x/img/aYguV3GCD9uiDPGHMRvAc7FmXxo=/fit-in/1800x1200/filters:strip_icc()/pic4823895.jpg)"
+img3: "![](https://cf.geekdo-images.com/W5XwXmBN3t4PA0v44FM6nA__imagepage@2x/img/r07uJTpPRsT9QGTFB9IrJZaOXKk=/fit-in/1800x1200/filters:strip_icc()/pic4823896.jpg)"
+rulebook:
+level: 1
+player:
+duration:
+tags:
 ---
 
 

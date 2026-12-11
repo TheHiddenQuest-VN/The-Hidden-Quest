@@ -3,8 +3,19 @@ publish: true
 title: Unlock! Game Adventures
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:22.401Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: unlock
+cover-img: "![](https://cf.geekdo-images.com/A6-wiP1KFOpTmNNAJ9kizQ__itemrep@2x/img/SySrS2j_qQvk4WGV4Iz1UJw6Muc=/fit-in/492x600/filters:strip_icc()/pic6498928.jpg)"
+img1: "![](https://cf.geekdo-images.com/_UGpgvhYddCOhBpMEbND0Q__imagepage@2x/img/crsAT66KfgQ1INs2RZ8ZM29jiaU=/fit-in/1800x1200/filters:strip_icc()/pic7520199.jpg)"
+img2: "![](https://cf.geekdo-images.com/hCHmRzbRqK9wP1bXQ9Np2w__imagepage/img/VOvlraD8jmBJ33fTBUIxtdxE6is=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6521012.jpg)"
+img3: "![](https://cf.geekdo-images.com/EBF4lm0MXajpkj-W0TSdAA__imagepage/img/X-Fu2iuoKL4xujPdGGBNICW7yH4=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6521011.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

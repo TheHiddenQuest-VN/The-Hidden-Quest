@@ -3,8 +3,19 @@ publish: true
 title: "Unlock! Kids: Stories from the Past "
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:24.195Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: unlock
+cover-img: "![](https://cf.geekdo-images.com/ZJzmrd4HtEwxUazRjqkk4g__itemrep@2x/img/j7CPfrjjTgvqR2-qWhLcqw5tHZU=/fit-in/492x600/filters:strip_icc()/pic7242936.jpg)"
+img1: "![](https://cf.geekdo-images.com/ErGZ1bxGLIHH-g59B5sLHA__imagepage@2x/img/RiPj-mO_rl2Jezuf3Q0FKD1ERLE=/fit-in/1800x1200/filters:strip_icc()/pic7851316.jpg)"
+img2: "![](https://cf.geekdo-images.com/jKzyTYtRIuD93owmNmid_Q__imagepage@2x/img/3-WecHUJ5IOorwdmYLaeKX9NWy0=/fit-in/1800x1200/filters:strip_icc()/pic8150699.jpg)"
+img3: "![](https://cf.geekdo-images.com/wXkgS13Cy9sRRsJF5wPDLw__imagepage@2x/img/mPaQuvAqhTAKpoQ0eSkFciyCbZU=/fit-in/1800x1200/filters:strip_icc()/pic8150702.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

@@ -3,8 +3,19 @@ publish: true
 title: Orapa Mine
 created: 2026-12-11T12:27
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:41.107Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: opara
+cover-img: "![](https://cf.geekdo-images.com/AA9S_-ZXnIFS0ABiFxmZ9w__itemrep@2x/img/3xjeRuilxuN28GSiIO2bSEoNYhc=/fit-in/492x600/filters:strip_icc()/pic8307047.jpg)"
+img1: "![](https://cf.geekdo-images.com/ep67HOZABnUlTmT9LrL9mw__imagepage@2x/img/WYpNRFHaM4v8PMsvsi1kS0hb6NE=/fit-in/1800x1200/filters:strip_icc()/pic8429054.jpg)"
+img2: "![](https://cf.geekdo-images.com/jWLcxN_0waoeISScc1IcZg__imagepage@2x/img/PxEgtgX4F-FL8qBhcWS7IYSw9oQ=/fit-in/1800x1200/filters:strip_icc()/pic9704215.jpg)"
+img3: "![](https://cf.geekdo-images.com/22Ag_6AInuY-AGL7H1iKEA__imagepage@2x/img/u5HFzoAZwNSvu_Or5ozxlkdKyxk=/fit-in/1800x1200/filters:strip_icc()/pic9704216.jpg)"
+rulebook:
+level: 1
+player:
+duration:
+tags:
 ---
 
 

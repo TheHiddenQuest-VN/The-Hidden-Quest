@@ -3,8 +3,19 @@ publish: true
 title: Townsfolk Tussle
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:50.268Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: towntussle
+cover-img: "![](https://cf.geekdo-images.com/TTcBhaKBofvzn8D4VGUswg__itemrep@2x/img/KR5Eh6FWAtOuy6vVOuqi2UvweWc=/fit-in/492x600/filters:strip_icc()/pic5497881.jpg)"
+img1: "![](https://cf.geekdo-images.com/DsmnC70m6pn9vh1ZmeIRlQ__imagepage/img/_Ut_o_JkiPHtAYEX7sdDsPZZPn4=/fit-in/900x600/filters:no_upscale():strip_icc()/pic5593710.png)"
+img2: "![](https://cf.geekdo-images.com/Q7GpE0w67oi658z5HWtuBg__imagepage/img/mWB-dxtLheLuNFn3g9QJCFO7snU=/fit-in/900x600/filters:no_upscale():strip_icc()/pic5686823.jpg)"
+img3: "![](https://cf.geekdo-images.com/SmBsZQzOi2YPf6SCEVCZqw__imagepage/img/KSVLeAD0YH7QDKfCK993oVUAq_U=/fit-in/900x600/filters:no_upscale():strip_icc()/pic5702270.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

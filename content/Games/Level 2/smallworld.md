@@ -3,8 +3,19 @@ publish: true
 title: Small World
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:20.752Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: smallworld
+cover-img: "![](https://cf.geekdo-images.com/aoPM07XzoceB-RydLh08zA__itemrep@2x/img/BabTTgEL6Yl0SoDzh9yyx_3mtp8=/fit-in/492x600/filters:strip_icc()/pic428828.jpg)"
+img1: "![](https://cf.geekdo-images.com/PQ2kqosMmRUKGPMxsLHRUg__imagepage/img/sGBaFqH18VMNl8YkcxjH8da5Tws=/fit-in/900x600/filters:no_upscale():strip_icc()/pic455932.jpg)"
+img2: "![](https://cf.geekdo-images.com/NPBrqVXdY0AAhi5RK9SM3Q__imagepage/img/hNIMQYYOrHnp0wEqs-WOMqGDdys=/fit-in/900x600/filters:no_upscale():strip_icc()/pic428843.jpg)"
+img3: "![](https://cf.geekdo-images.com/nuIPtcBeo4AXB6_fNTuJAA__imagepage@2x/img/JaXn40llbUizLsGrfNjdpKIgZ7M=/fit-in/1800x1200/filters:strip_icc()/pic1567797.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

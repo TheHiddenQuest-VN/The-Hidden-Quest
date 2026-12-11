@@ -3,8 +3,19 @@ publish: true
 title: Dead Cells
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:31.798Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: deadcell
+cover-img: "![](https://cf.geekdo-images.com/N_5Dz0GeI5dGBzSrBMEqrg__itemrep@2x/img/zMZshjK884FWzF-XRTQ8lJ_EEsw=/fit-in/492x600/filters:strip_icc()/pic7336034.jpg)"
+img1: "![](https://cf.geekdo-images.com/fIekICsmjAgP8QExTW4AMw__imagepage@2x/img/BlEojQZBKaUHAlMf-hxEycwsJDw=/fit-in/1800x1200/filters:strip_icc()/pic7403780.jpg)"
+img2: "![](https://cf.geekdo-images.com/p9831mkJlb_vQXlbiUmbCQ__imagepage@2x/img/rrIw1C7CfCiLWxuscnP1S6ooavI=/fit-in/1800x1200/filters:strip_icc()/pic7411144.jpg)"
+img3: "![](https://cf.geekdo-images.com/vJQ52unf3wzjlL1Jii5lHA__imagepage@2x/img/KgDcL2PWUV9bhi0DFbz63pZAuN0=/fit-in/1800x1200/filters:strip_icc()/pic8483556.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

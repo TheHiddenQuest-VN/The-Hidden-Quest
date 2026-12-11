@@ -3,8 +3,19 @@ publish: true
 title: Unlock! Exotic Adventures
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:22.400Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: unlock
+cover-img: "![](https://cf.geekdo-images.com/RDhNC7mIZHdNBfRRQ7q7nA__itemrep@2x/img/hEtKrCGCybOu3KNh5dLIgOW7Gno=/fit-in/492x600/filters:strip_icc()/pic4511284.png)"
+img1: "![](https://cf.geekdo-images.com/BlHAKQVwgdzCsYASWebfrg__imagepage/img/a9QmhsleNDroQ3qQ3Ir899SPGm0=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6218947.jpg)"
+img2: "![](https://cf.geekdo-images.com/yDq9ubpBb25VQqTXuZcczA__imagepage/img/pXQ2AXWvVsS2LZyOd_xPterCLY0=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6218948.jpg)"
+img3: "![](https://cf.geekdo-images.com/bbY5tH_Gl6Bs3kPvfdSTvA__imagepage/img/4WEixaF_8QgNlzUr9XVRv_rmlno=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6218950.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

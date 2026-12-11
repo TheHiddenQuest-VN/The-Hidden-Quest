@@ -3,8 +3,19 @@ publish: true
 title: "Marvel Villainous: We Are Venom"
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:43.975Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: villainous
+cover-img: "![](https://cf.geekdo-images.com/Wp6VD-VCB0geMnbwYHv0Fg__itemrep/img/3nMgwwM65OkFo4Zv332uBmFpPiE=/fit-in/246x300/filters:strip_icc()/pic7092673.png)"
+img1: "![](https://cf.geekdo-images.com/TSxfBOCo7PtxlQVT3UMi3w__imagepage/img/fHDMq_abiSXzOo5Zj1_jiAU5z50=/fit-in/900x600/filters:no_upscale():strip_icc()/pic9631759.jpg)"
+img2: "![](https://cf.geekdo-images.com/tw4jAq08tjMlT-pgvahRjQ__imagepage/img/Hus_fBaZ47T0c7NWpAY6Dlhl1mo=/fit-in/900x600/filters:no_upscale():strip_icc()/pic9631758.jpg)"
+img3: "![](https://cf.geekdo-images.com/uC4XmCvDxjAXVNxTz00cHA__imagepage/img/Urx7YDdQEN3cuXtqBY9eUvSL_Sc=/fit-in/900x600/filters:no_upscale():strip_icc()/pic9631753.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

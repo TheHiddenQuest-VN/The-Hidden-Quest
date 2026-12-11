@@ -3,8 +3,19 @@ publish: true
 title: "Disney Villainous: Bigger And Badder"
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:33.920Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: villainous
+cover-img: "![](https://cf.geekdo-images.com/p2AffonSuYOAnxCm7KGzCQ__itemrep@2x/img/Yatyl79lI0WXCixHOLeFDPKjEDU=/fit-in/492x600/filters:strip_icc()/pic6560851.png)"
+img1: "![](https://cf.geekdo-images.com/d6prJPFX1SHSmXyjuiLvDA__imagepage/img/n2kABD4vAB-6flicq8n9o86N1oM=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6764287.jpg)"
+img2: "![](https://cf.geekdo-images.com/GGa9V_OfCPhNKbIveDzYjw__imagepage/img/H2R9YOgeXALbRhGJ-5MKfbGvUo4=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6764286.jpg)"
+img3: "![](https://cf.geekdo-images.com/FUbJEaPjct2y8HjxPQ1Eaw__imagepage@2x/img/OWWYvpAt9STgc8pbd_Ji9ncu8yo=/fit-in/1800x1200/filters:strip_icc()/pic6792982.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

@@ -3,8 +3,19 @@ publish: true
 title: Meow Meow Dice
 created: 2026-12-11T12:27
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:41.096Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: meow
+cover-img: "![](https://cf.geekdo-images.com/8etymvRTSRTqtHUECsXv9w__itemrep@2x/img/o56mvhxzDi-gjzPCI0mtKaVkuww=/fit-in/492x600/filters:strip_icc()/pic8732580.png)"
+img1: "![](https://cf.geekdo-images.com/GEkvFN_LB2oQjZFFKfNiOQ__imagepage/img/MVpm6VUZ9IQhixhm2VtPBiofNGM=/fit-in/900x600/filters:no_upscale():strip_icc()/pic8973102.jpg)"
+img2: "![](https://cf.geekdo-images.com/4Dt6OODvjsMqAQAkd09MxA__imagepage@2x/img/hMS67sRt1DCbqkEsJhBOUpKI0hw=/fit-in/1800x1200/filters:strip_icc()/pic8973096.jpg)"
+img3: "![](https://cf.geekdo-images.com/YXHgRZaldVQPmoy1AaxvyA__imagepage@2x/img/Kn5hf85pRd3tJSwhTNcmbEzPkKA=/fit-in/1800x1200/filters:strip_icc()/pic8973100.jpg)"
+rulebook:
+level: 1
+player:
+duration:
+tags:
 ---
 
 

@@ -3,8 +3,19 @@ publish: true
 title: Clank!
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:56.391Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: clank
+cover-img: "![](https://cf.geekdo-images.com/DPjV1iI0ygo5Bl3XLNRiIg__itemrep@2x/img/mmZozOIJSKk9eOjSnCBCB5jbURM=/fit-in/492x600/filters:strip_icc()/pic4449526.jpg)"
+img1: "![](https://cf.geekdo-images.com/DiaI62T4Wnhr9VYjn-whYQ__imagepage@2x/img/xLd8yg6HTr487d7-RKfkEQX017I=/fit-in/1800x1200/filters:strip_icc()/pic3127910.jpg)"
+img2: "![](https://cf.geekdo-images.com/YHzL1ZqzVVK98XBSQWlWlA__imagepage@2x/img/8zWJAbpaz7NOuntLCuA09gn7XDo=/fit-in/1800x1200/filters:strip_icc()/pic3238808.jpg)"
+img3: "![](https://cf.geekdo-images.com/2PlTLG4adujrMP8P6IQlYQ__imagepage@2x/img/EGGRVoe0aZjdMBKwyig3D0xl5po=/fit-in/1800x1200/filters:strip_icc()/pic3630836.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

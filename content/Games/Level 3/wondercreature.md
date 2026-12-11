@@ -3,8 +3,19 @@ publish: true
 title: Wondrous Creatures
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:50.273Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: wondercreature
+cover-img: "![](https://cf.geekdo-images.com/3ue_3La0WYopTSDER3shUA__itemrep@2x/img/nhCM2El44ClhGmkxbgQrKIC2Wpk=/fit-in/492x600/filters:strip_icc()/pic8389014.jpg)"
+img1: "![](https://cf.geekdo-images.com/pJMkMAyEs2YIVOMrl2xLKg__imagepage@2x/img/01up8nuqqGbpCS4O3DQ-8p4Xky4=/fit-in/1800x1200/filters:strip_icc()/pic8385105.jpg)"
+img2: "![](https://cf.geekdo-images.com/dcMbFMODbCz5Q-dysdMISg__imagepage@2x/img/da9zsnXREeCD08g5Czi5E3TnrnU=/fit-in/1800x1200/filters:strip_icc()/pic8129661.jpg)"
+img3: "![](https://cf.geekdo-images.com/_8krBllRs2mxN1ocmAJ2IA__imagepage@2x/img/0B3oUlw8A8rYhrs38lWXB0RMOL4=/fit-in/1800x1200/filters:strip_icc()/pic8512010.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

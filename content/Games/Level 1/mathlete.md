@@ -3,8 +3,19 @@ publish: true
 title: Magical Athlete
 created: 2026-12-11T12:27
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:39.427Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: mathlete
+cover-img: "![](https://cf.geekdo-images.com/1uW8t9AkuqOF0xjv_sXKgw__itemrep@2x/img/tTDOzC0g3A_Y4U3clbrJsn2IYz0=/fit-in/492x600/filters:strip_icc()/pic9106864.png)"
+img1: "![](1mathlete.png)"
+img2: "![](2mathlete.png)"
+img3: "![](3mathlete.png)"
+rulebook:
+level: 1
+player:
+duration:
+tags:
 ---
 
 

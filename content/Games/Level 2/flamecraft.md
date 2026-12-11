@@ -3,8 +3,19 @@ publish: true
 title: Flamecraft
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:02.890Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: flamecraft
+cover-img: "![](https://cf.geekdo-images.com/EvGtnsBDcfnKiqSiXHothQ__itemrep@2x/img/lMi8fqoaMgzk1eoJl96F1xIUioQ=/fit-in/492x600/filters:strip_icc()/pic6605448.jpg)"
+img1: "![](1flamecraft.png)"
+img2: "![](2flamecraft.png)"
+img3: "![](3flamecraft.png)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

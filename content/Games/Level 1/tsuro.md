@@ -3,8 +3,19 @@ publish: true
 title: Tsuro
 created: 2026-12-11T12:27
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:46.946Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: tsuro
+cover-img: "![](https://cf.geekdo-images.com/2V3d4ryhxkS3RoPtDrvpUw__itemrep@2x/img/SBVgCppEwzgoEaB7uX8XDvLQYtk=/fit-in/492x600/filters:strip_icc()/pic875761.jpg)"
+img1: "![](1tsuro.png)"
+img2: "![](2tsuro.png)"
+img3: "![](3tsuro.png)"
+rulebook:
+level: 1
+player:
+duration:
+tags:
 ---
 
 

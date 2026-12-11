@@ -3,8 +3,19 @@ publish: true
 title: "Monster Hunter World: The Board Game - Wildspire Waste"
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:43.968Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: monhunt
+cover-img: "![](https://cf.geekdo-images.com/4PKoJ0Y5onSh8VfLl60v9w__itemrep@2x/img/cRFwLpJ_alElIKg84LyBlqRkltw=/fit-in/492x600/filters:strip_icc()/pic8690029.jpg)"
+img1: "![](https://cf.geekdo-images.com/jIyQDTqEgeBjo_Rjp-6kYA__imagepage@2x/img/5iCA4WZ7simfetddeZ8Ry3TSEvs=/fit-in/1800x1200/filters:strip_icc()/pic8690002.jpg)"
+img2: "![](https://cf.geekdo-images.com/8RDLaPgJq2cOT1CVmnHr_Q__imagepage/img/3vnGu5GxuaJhtFxUK4K5WUcezTU=/fit-in/900x600/filters:no_upscale():strip_icc()/pic9196109.png)"
+img3: "![](https://cf.geekdo-images.com/OXNDm0R-X4r6kIU9pddu8g__imagepage@2x/img/xtFHBN5bjwmhhv3WXPFs1LpG7ws=/fit-in/1800x1200/filters:strip_icc()/pic8689982.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

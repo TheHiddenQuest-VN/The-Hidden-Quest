@@ -3,8 +3,19 @@ publish: true
 title: Unlock! Mystery Adventures
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:25.908Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: unlock
+cover-img: "![](https://cf.geekdo-images.com/GeFlXKbZORHBWca3Sl8tSQ__itemrep@2x/img/mv4GHYX-sTA3petLFkk05frj-jI=/fit-in/492x600/filters:strip_icc()/pic3588255.jpg)"
+img1: "![](https://cf.geekdo-images.com/FGTkmjkkWFLVzwsPscgyGw__imagepage/img/i3dfVN3VkLuzlBDvYiIR5zH_APo=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6218905.jpg)"
+img2: "![](https://cf.geekdo-images.com/lfQP6WK3vrVDm4VQMidAPg__imagepage/img/MmXORpQg8Z9OqwFHpfQ_J3TEmnE=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6218906.jpg)"
+img3: "![](https://cf.geekdo-images.com/R7YA6U0X_PTWrUzt2Js7MA__imagepage/img/UCuoHviNUvg67pVHAs9Z_GWTGXg=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6218907.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

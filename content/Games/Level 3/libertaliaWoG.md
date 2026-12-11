@@ -3,8 +3,19 @@ publish: true
 title: "Libertalia: Winds Of Galecrest"
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:40.909Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: libertalia
+cover-img: "![](https://cf.geekdo-images.com/6e-V_Xb2IsAsMNXU18Fi6A__itemrep@2x/img/i-x22ekmJfKuFHtae4NL51fvAMU=/fit-in/492x600/filters:strip_icc()/pic6669033.jpg)"
+img1: "![](https://cf.geekdo-images.com/UztjBGH4KK5P_0LqAqiDkA__imagepage@2x/img/4pgayyN5Nmkdnw0wzrpIm-CKwCU=/fit-in/1800x1200/filters:strip_icc()/pic6689766.jpg)"
+img2: "![](https://cf.geekdo-images.com/EMbJwzabREXJlBfyX_sqjQ__imagepage@2x/img/wDKIsgGrWZwqOaYkA3wCjaX_E6M=/fit-in/1800x1200/filters:strip_icc()/pic6673460.jpg)"
+img3: "![](https://cf.geekdo-images.com/p4-7mBu8yrhx2BiLOzKF-Q__imagepage@2x/img/NlnQKSVfWHzkjDpWSuY5BSeVt60=/fit-in/1800x1200/filters:strip_icc()/pic6673459.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

@@ -3,8 +3,19 @@ publish: true
 title: Blood On The Clocktower
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:31.790Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: botclocktower
+cover-img: "![](https://cf.geekdo-images.com/HINb2nkFn5IiZxAlzQIs4g__itemrep@2x/img/f8s-g70BViz6Thkzu5_jYoGf8BA=/fit-in/492x600/filters:strip_icc()/pic7009391.jpg)"
+img1: "![](1botclocktower.png)"
+img2: "![](2botclocktower.png)"
+img3: "![](3botclocktower.png)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

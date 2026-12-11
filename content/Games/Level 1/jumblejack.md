@@ -3,8 +3,19 @@ publish: true
 title: Jumblejack
 created: 2026-12-11T12:27
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:36.710Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: jumblejack
+cover-img: "![](https://cf.geekdo-images.com/CFR4YjAnBr5L-bAmSITRrA__itemrep@2x/img/OCTlAIrkTVI8OzyW_DOEKGbKCME=/fit-in/492x600/filters:strip_icc()/pic9512800.png)"
+img1: "![](1jumblejack.png)"
+img2: "![](2jumblejack.png)"
+img3: "![](3jumblejack.png)"
+rulebook:
+level: 1
+player:
+duration:
+tags:
 ---
 
 

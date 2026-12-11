@@ -3,8 +3,19 @@ publish: true
 title: "Unmatched: Lee Vs Ali"
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:24.203Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: unmatch
+cover-img: "![](https://cf.geekdo-images.com/0cKAx_d2KTNWMktH0EKmzg__itemrep@2x/img/YV4x-EDSiAmDD1sAVVT4GBvVwiY=/fit-in/492x600/filters:strip_icc()/pic9258569.jpg)"
+img1: "![](https://cf.geekdo-images.com/-rEcZVU3Eh9PgfGTQpvZ_w__imagepage@2x/img/SmWgYBedOIeBbDAzG3uXiJamx50=/fit-in/1800x1200/filters:strip_icc()/pic9289367.jpg)"
+img2: "![](https://cf.geekdo-images.com/HT8YaPDoL_w8BS4SI9wT9Q__imagepage@2x/img/YIkMlcQoqcAlDyBPXYfMJ1uW4fw=/fit-in/1800x1200/filters:strip_icc()/pic9395671.jpg)"
+img3: "![](https://cf.geekdo-images.com/n8HdRbqzUwwRGcrqLrdVjg__imagepage@2x/img/oZ7oUFI9v_p5l-pRc-LbGUA-ue0=/fit-in/1800x1200/filters:strip_icc()/pic9452531.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

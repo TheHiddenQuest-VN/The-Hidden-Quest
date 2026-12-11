@@ -3,8 +3,19 @@ publish: true
 title: Carcassonne
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:53.623Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: carcassonne
+cover-img: "![](https://cf.geekdo-images.com/peUgu3A20LRmAXAMyDQfpQ__itemrep/img/6TWoEvnQQe_sO--6WLd_PQOnEQg=/fit-in/246x300/filters:strip_icc()/pic8621446.jpg)"
+img1: "![](1carcassonne.png)"
+img2: "![](2carcassonne.png)"
+img3: "![](3carcassonne.png)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

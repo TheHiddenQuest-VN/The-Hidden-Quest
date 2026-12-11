@@ -3,8 +3,19 @@ publish: true
 title: Slay The Spire
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:48.187Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: slayspire
+cover-img: "![](https://cf.geekdo-images.com/PQzVclEoOQ_wr4e1V86kxA__itemrep@2x/img/-46swiY5b8F2Gv6nplJvhSoWdmY=/fit-in/492x600/filters:strip_icc()/pic8157856.png)"
+img1: "![](1slayspire.png)"
+img2: "![](2slayspire.png)"
+img3: "![](3slayspire.png)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

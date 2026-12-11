@@ -3,8 +3,19 @@ publish: true
 title: Fugitive
 created: 2026-12-11T12:27
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:34.912Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: fugitive
+cover-img: "![](https://cf.geekdo-images.com/Jeukp3NUs-u6i3SuF-yE4A__itemrep/img/R3GgdmOYG8OOEdEicRupvhUbb1U=/fit-in/246x300/filters:strip_icc()/pic3481216.png)"
+img1: "![](https://cf.geekdo-images.com/N1oxraTFJT5KZa9GCIDPRA__imagepage/img/BjsHc8VvSKkzOl9qSuk2g_iNyzU=/fit-in/900x600/filters:no_upscale():strip_icc()/pic3465637.jpg)"
+img2: "![](https://cf.geekdo-images.com/f0I4Dl5KsG3YUV-K9kkidQ__imagepage/img/ViWP2uM9XP6H72YwH4m0yHJ311Q=/fit-in/900x600/filters:no_upscale():strip_icc()/pic4869388.jpg)"
+img3: "![](https://cf.geekdo-images.com/sQdYXRq38ApaIsXv0Loz9w__imagepage/img/A24hgoeMFIi6gjMhSdK-rwDjwdk=/fit-in/900x600/filters:no_upscale():strip_icc()/pic4679207.jpg)"
+rulebook:
+level: 1
+player:
+duration:
+tags:
 ---
 
 

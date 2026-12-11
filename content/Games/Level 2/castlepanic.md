@@ -3,8 +3,19 @@ publish: true
 title: Castle Panic
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:53.626Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: castlepanic
+cover-img: "![](https://cf.geekdo-images.com/OJv4Tk8cYjbraLt3XooFyw__small@2x/img/CF8qe5wy2jpE49ppBoUGNJQcR1w=/fit-in/400x300/filters:strip_icc()/pic4379653.jpg)"
+img1: "![](https://cf.geekdo-images.com/fVDLMuiHp5xzzKJe2BJMRw__imagepage/img/4ChZCH0A1u4I2KUc7tTN7JFp8yM=/fit-in/900x600/filters:no_upscale():strip_icc()/pic504409.jpg)"
+img2: "![](https://cf.geekdo-images.com/6xjIWqmOVjPd5kQvXHwX3Q__imagepage/img/9ueAo9JgUmkj76u7MFN-C11GZ-s=/fit-in/900x600/filters:no_upscale():strip_icc()/pic504411.jpg)"
+img3: "![](https://cf.geekdo-images.com/20yb8gAimlC2Q6ijDLXHqA__imagepage/img/y-zqv4zvCyyDXQB8CbKCuAMm90I=/fit-in/900x600/filters:no_upscale():strip_icc()/pic635062.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

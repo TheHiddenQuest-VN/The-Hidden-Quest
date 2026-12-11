@@ -3,8 +3,19 @@ publish: true
 title: "Unmatched: Stars And Stripes"
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:24.197Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: unmatch
+cover-img: "![](https://cf.geekdo-images.com/qFcYoN5JBAu6AJSsy_7h3g__itemrep@2x/img/0zFuLyE6lhZdcHderIYiE9h15UI=/fit-in/492x600/filters:strip_icc()/pic9472155.jpg)"
+img1: "![](https://cf.geekdo-images.com/fGMv7Ip1o_Q-iZQ82Y4Tkg__imagepage/img/FdecWlVBbb2700eg2JXeGPp3PA4=/fit-in/900x600/filters:no_upscale():strip_icc()/pic9718018.png)"
+img2: "![](https://cf.geekdo-images.com/0YY1_bKt7DJXlBPXbhld4A__imagepage@2x/img/Ut_DlR9FM2x6NjoIdP6T-RM-FTI=/fit-in/1800x1200/filters:strip_icc()/pic9509375.jpg)"
+img3: "![](https://cf.geekdo-images.com/e9y_HErBsPi4CMUarQf83g__imagepage@2x/img/4Mqhfwv-hBG0wfvO4raTGewK7MY=/fit-in/1800x1200/filters:strip_icc()/pic9509374.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

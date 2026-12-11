@@ -3,8 +3,19 @@ publish: true
 title: "Unmatched: Sun's Origin"
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:25.904Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: unmatch
+cover-img: "![](https://cf.geekdo-images.com/i7n6LkRIskDq1438AgO0VA__itemrep@2x/img/y_-04FPhGBJ6P1T2IALvGwBxvlg=/fit-in/492x600/filters:strip_icc()/pic7437242.jpg)"
+img1: "![](https://cf.geekdo-images.com/2jhncQxcK5oAhb82XJhrpA__imagepage@2x/img/aFfzB9-lcfUcAIi3cia0lDPTuPA=/fit-in/1800x1200/filters:strip_icc()/pic7960107.png)"
+img2: "![](https://cf.geekdo-images.com/f5Vg_cyMnuD2CpOZiGLLLQ__imagepage/img/xlqAvXbcZ7u0ssq7bjeUV9_aNGo=/fit-in/900x600/filters:no_upscale():strip_icc()/pic7960103.png)"
+img3: "![](https://cf.geekdo-images.com/vE0GtJT2E6nZJbrC6d2CXA__imagepage@2x/img/e3q7QP7sUm4AKNxHD8fV5KCRKBE=/fit-in/1800x1200/filters:strip_icc()/pic8352229.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

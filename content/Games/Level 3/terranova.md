@@ -3,8 +3,19 @@ publish: true
 title: Terra Nova
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:48.197Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: terranova
+cover-img: "![](https://cf.geekdo-images.com/vtUlmpCE_ij4Us9hOPPcZw__itemrep@2x/img/_g8JPP02fYgpXFmWD-M2PWw5t7A=/fit-in/492x600/filters:strip_icc()/pic6896566.png)"
+img1: "![](https://cf.geekdo-images.com/MMHkAV7znEWWzWA5jJh5Yg__imagepage@2x/img/KOiY1RPwKyrdbeFvzG2OtMxWBGg=/fit-in/1800x1200/filters:strip_icc()/pic6896567.jpg)"
+img2: "![](https://cf.geekdo-images.com/WGivutRg99YSJvSb5tXysg__imagepage@2x/img/Z8cdJjoFq6bIzyLaGCHWx_AAcJg=/fit-in/1800x1200/filters:strip_icc()/pic8088542.png)"
+img3: "![](https://cf.geekdo-images.com/rhWcY9H2nblFE-N2skgLlg__imagepage@2x/img/zGpNgBYsGMii_TcQedCokUcuIlk=/fit-in/1800x1200/filters:strip_icc()/pic7717042.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

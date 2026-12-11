@@ -3,8 +3,19 @@ publish: true
 title: Hues And Cues
 created: 2026-12-11T12:27
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:36.706Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: huescues
+cover-img: "![](https://cf.geekdo-images.com/jdR8WW75HkaoHGMTCIx9lA__itemrep/img/OJqZ2Oii6P_msEKVwQ9y7Nfp55o=/fit-in/246x300/filters:strip_icc()/pic5390676.jpg)"
+img1: "![](https://cf.geekdo-images.com/ubVdOJfp7dCxzyTzU89ZbA__imagepage/img/qK8pRVew69m5KWgF_qGD1AaV4QQ=/fit-in/900x600/filters:no_upscale():strip_icc()/pic5947962.jpg)"
+img2: "![](https://cf.geekdo-images.com/3LAf_8Z_8h5AyBky9c9ACg__imagepage/img/i5QpZSmHcUUWzloogvv_QJfSDik=/fit-in/900x600/filters:no_upscale():strip_icc()/pic5413867.jpg)"
+img3: "![](https://cf.geekdo-images.com/__NT4qOWO4061V2OwrPGPQ__imagepage/img/qikL8H4UDiS3HbXorkcg74_eBA8=/fit-in/900x600/filters:no_upscale():strip_icc()/pic5413869.jpg)"
+rulebook:
+level: 1
+player:
+duration:
+tags:
 ---
 
 

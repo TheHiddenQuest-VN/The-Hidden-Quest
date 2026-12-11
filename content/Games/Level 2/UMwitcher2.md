@@ -3,8 +3,19 @@ publish: true
 title: "Unmatched: The Witcher – Steel And Silver"
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:25.907Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: unmatch
+cover-img: "![](https://cf.geekdo-images.com/Vjy4oPIY0knUxVWoKt6o4g__itemrep/img/U01MgA9V6VnnAYovfst5MkRWW10=/fit-in/246x300/filters:strip_icc()/pic8419480.jpg)"
+img1: "![](https://cf.geekdo-images.com/hN5jC_IP_DoawgXpkN5W8A__imagepage/img/Gi3NjQwYH7rc3onAaPBjZxxvf58=/fit-in/900x600/filters:no_upscale():strip_icc()/pic8712579.png)"
+img2: "![](https://cf.geekdo-images.com/-T6a5oMGdR9WtW-ly8QehA__imagepage/img/qiOkJjDv1WUfnGy6hQFviyXSy8k=/fit-in/900x600/filters:no_upscale():strip_icc()/pic9248835.jpg)"
+img3: "![](https://cf.geekdo-images.com/K7QkhAexfAFqVFpgGKoasw__imagepage/img/ZUfB8W9g1NT_BEogwxgBW5Sz-AM=/fit-in/900x600/filters:no_upscale():strip_icc()/pic9458709.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

@@ -3,8 +3,19 @@ publish: true
 title: "Unmatched: Little Red Riding Hood vs. Beowulf"
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:24.198Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: unmatch
+cover-img: "![](https://cf.geekdo-images.com/7CFgBadtCNf5Mzi1nsrL2Q__itemrep@2x/img/xbR152vmWGnadUDvpiihIdG63O0=/fit-in/492x600/filters:strip_icc()/pic5822480.jpg)"
+img1: "![](https://cf.geekdo-images.com/xEtinTj30EhmFv5mL7kf3g__imagepage@2x/img/1MfnXBHqR_mXAXXh7WmEKGFk-uE=/fit-in/1800x1200/filters:strip_icc()/pic5822483.png)"
+img2: "![](https://cf.geekdo-images.com/Ye_ETgwOvH_yZuHekPOtPA__imagepage/img/OGj0U-CePwwsikf5aS--Eaj_-eo=/fit-in/900x600/filters:no_upscale():strip_icc()/pic5822486.png)"
+img3: "![](https://cf.geekdo-images.com/N6ltdBUaHAZhSJWHFYgXMw__imagepage/img/LW3TLaMJCgj9HPRyJ3DviRnGeGo=/fit-in/900x600/filters:no_upscale():strip_icc()/pic8320777.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

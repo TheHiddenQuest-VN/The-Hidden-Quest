@@ -3,8 +3,19 @@ publish: true
 title: "Disney Villainous: Despicable Plots"
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:33.921Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: villainous
+cover-img: "![](https://cf.geekdo-images.com/Cjb2U8tHS1N1RCDThguFIg__itemrep@2x/img/JQk2L35Bt3bT_d68n0sIY8SF0ZU=/fit-in/492x600/filters:strip_icc()/pic5974997.png)"
+img1: "![](https://cf.geekdo-images.com/1zKKZ0aSuOW5tA4nCe3pXA__imagepage/img/GkL5QJtLaq03w_fF3L-L1rsZ0N4=/fit-in/900x600/filters:no_upscale():strip_icc()/pic5974990.png)"
+img2: "![](https://cf.geekdo-images.com/2v_OEB4MbSSHIMJ9uoacyA__imagepage/img/phUGFCDgxSrl5jlcZPDWMtd6pc0=/fit-in/900x600/filters:no_upscale():strip_icc()/pic5974986.jpg)"
+img3: "![](https://cf.geekdo-images.com/bcEaKgt98HkTcwlERMX1IA__imagepage/img/0AFCdjoxICcuRVxeYl4nxeQd5qw=/fit-in/900x600/filters:no_upscale():strip_icc()/pic5974985.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

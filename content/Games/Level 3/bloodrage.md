@@ -3,8 +3,19 @@ publish: true
 title: Blood Rage
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:29.961Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: bloodrage
+cover-img: "![](https://cf.geekdo-images.com/HkZSJfQnZ3EpS214xtuplg__itemrep@2x/img/0UtNZAn18np4NC4jpHgt54OIiNs=/fit-in/492x600/filters:strip_icc()/pic2439223.jpg)"
+img1: "![](https://cf.geekdo-images.com/VgiPj74geE478YmENrvCXw__imagepage/img/EIOPqkpBtUHnw_WpniIYjOvx83s=/fit-in/900x600/filters:no_upscale():strip_icc()/pic2435579.jpg)"
+img2: "![](https://cf.geekdo-images.com/Q4WNxa3C1Z7qK4zqjNJtwg__imagepage/img/wXidK--5oHjXxhPossTYqhGm11U=/fit-in/900x600/filters:no_upscale():strip_icc()/pic2341491.jpg)"
+img3: "![](https://cf.geekdo-images.com/abA_p5_KltA4M6KsFYKbug__imagepage@2x/img/juS8tf1L2w7mACo0Esuft6hoJfQ=/fit-in/1800x1200/filters:strip_icc()/pic8644950.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

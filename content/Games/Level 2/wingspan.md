@@ -3,8 +3,19 @@ publish: true
 title: Wingspan
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:27.641Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: span
+cover-img: "![](https://cf.geekdo-images.com/yLZJCVLlIx4c7eJEWUNJ7w__itemrep@2x/img/veohwKEtFpERbDq7xGMggHqLKX8=/fit-in/492x600/filters:strip_icc()/pic4458123.jpg)"
+img1: "![](1wingspan.png)"
+img2: "![](2wingspan.png)"
+img3: "![](3wingspan.png)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

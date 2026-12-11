@@ -3,8 +3,19 @@ publish: true
 title: Hungry Monkey
 created: 2026-12-11T12:27
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:36.702Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: hmonkey
+cover-img: "![](https://cf.geekdo-images.com/S-ERK2VaFPlAr7Vvf6YAaw__itemrep@2x/img/LOrjwwsjCWwgZZiPFOzS8e0lHhk=/fit-in/492x600/filters:strip_icc()/pic6649431.jpg)"
+img1: "![](https://cf.geekdo-images.com/j2Z55b8O8Jk2h9tj_kxaUA__imagepage@2x/img/Cvoz8DKY9vpNwnWwBTNpeEfV3VI=/fit-in/1800x1200/filters:strip_icc()/pic7864989.jpg)"
+img2: "![](https://cf.geekdo-images.com/Ut_Uh8jZSQARYrlDQv0rsg__imagepage@2x/img/Kaua4Q-XY7fuG909Qg9ftVHFKBA=/fit-in/1800x1200/filters:strip_icc()/pic7794044.jpg)"
+img3: "![](https://cf.geekdo-images.com/3SVPlTP8OtDUKXDO--9-bA__imagepage@2x/img/i8wQWatVyu0hGPU7RU5ioNldr7c=/fit-in/1800x1200/filters:strip_icc()/pic8278386.jpg)"
+rulebook:
+level: 1
+player:
+duration:
+tags:
 ---
 
 

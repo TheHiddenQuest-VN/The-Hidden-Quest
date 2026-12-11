@@ -3,8 +3,19 @@ publish: true
 title: Brick Like This!
 created: 2026-12-11T12:27
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:29.052Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: brick
+cover-img: "![](https://cf.geekdo-images.com/CZKKeMBDeyPCRvFmOKsqKQ__itemrep/img/gJHW10SqthL7S0MSiO1cEDvbb8U=/fit-in/246x300/filters:strip_icc()/pic9048844.png)"
+img1: "![](1brick.png)"
+img2: "![](2brick.png)"
+img3: "![](3brick.png)"
+rulebook:
+level: 1
+player:
+duration:
+tags:
 ---
 
 

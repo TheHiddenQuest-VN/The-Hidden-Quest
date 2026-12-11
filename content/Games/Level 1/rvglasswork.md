@@ -3,8 +3,19 @@ publish: true
 title: River Valley Glassworks
 created: 2026-12-11T12:27
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:42.893Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: rvglasswork
+cover-img: "![](https://cf.geekdo-images.com/Rb2Hw7IDaF7evNMjrqMmXA__itemrep@2x/img/dV6bguBht0jepbjjfg9fMMZif2g=/fit-in/492x600/filters:strip_icc()/pic7886346.jpg)"
+img1: "![](https://cf.geekdo-images.com/Ul3TKNGoSVjAgS8_9NppxQ__imagepage@2x/img/HCRNocFg-Xwo1GQoXa6FfminKN0=/fit-in/1800x1200/filters:strip_icc()/pic9261353.jpg)"
+img2: "![](https://cf.geekdo-images.com/0g49GpmKdVl59OVuZ-jfMw__imagepage@2x/img/KXEwydDWDEHov0ZTUzwLmBkywmQ=/fit-in/1800x1200/filters:strip_icc()/pic8000122.png)"
+img3: "![](https://cf.geekdo-images.com/7g7FS8hePxiDf1oFoPJE8A__imagepage@2x/img/P-uY0hOpEVGwiRUAJEqI3TYZ8V8=/fit-in/1800x1200/filters:strip_icc()/pic9261361.jpg)"
+rulebook:
+level: 1
+player:
+duration:
+tags:
 ---
 
 

@@ -3,8 +3,19 @@ publish: true
 title: "Unlock! Kids: Detective Stories"
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:22.403Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: unlock
+cover-img: "![](https://cf.geekdo-images.com/dhi5C-GLcmu0znaI-2Wl1w__itemrep@2x/img/iAJCRdzmXHzF3_FYNhWmLy05SO0=/fit-in/492x600/filters:strip_icc()/pic6361149.jpg)"
+img1: "![](https://cf.geekdo-images.com/D7_Yb7q-n92DlB6_X58ieA__imagepage@2x/img/lW60dGOid0wELermo1iPdWeTZhc=/fit-in/1800x1200/filters:strip_icc()/pic6361150.png)"
+img2: "![](https://cf.geekdo-images.com/ctRHbDQC-Hk7sokYUJgeAQ__imagepage@2x/img/hGz_tC_l2Uck8ztbFebFi65cWcE=/fit-in/1800x1200/filters:strip_icc()/pic6407182.png)"
+img3: "![](https://cf.geekdo-images.com/xCOEEJsNPannXJ3v1Myk_g__imagepage@2x/img/8iSfOIdeWilt2fSn2iwDxcCy6vQ=/fit-in/1800x1200/filters:strip_icc()/pic6407180.png)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

@@ -3,8 +3,19 @@ publish: true
 title: "Unmatched: Slings and Arrows"
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:25.903Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: unmatch
+cover-img: "![](https://cf.geekdo-images.com/Xwf7MpziRPWrrY6ZPxU-Mg__itemrep@2x/img/s_mCZ9YCe7ftv9sQv6rEJr2LRuY=/fit-in/492x600/filters:strip_icc()/pic8074963.jpg)"
+img1: "![](https://cf.geekdo-images.com/ryf1LoUyWoCduBZWu3WvIw__imagepage@2x/img/yyhbpDRL-bV_Gnjd5tQg9cpJFCM=/fit-in/1800x1200/filters:strip_icc()/pic8417379.jpg)"
+img2: "![](https://cf.geekdo-images.com/OnsW-q9UVuTyhgyIF9ngSQ__imagepage@2x/img/sB1Gn1Oiuy5TZ0pQGsvNCPI-PI0=/fit-in/1800x1200/filters:strip_icc()/pic8417380.jpg)"
+img3: "![](https://cf.geekdo-images.com/lL-sfWNOoCFGQf1GK85GaA__imagepage@2x/img/JDt83u0Qn3Ib617pDMtFRYzKqnU=/fit-in/1800x1200/filters:strip_icc()/pic8417381.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

@@ -3,8 +3,19 @@ publish: true
 title: Skull King
 created: 2026-12-11T12:27
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:44.701Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: skullking
+cover-img: "![](https://cf.geekdo-images.com/wE4b8hwANeP29bJOCI7CnQ__small@2x/img/2OIhTvJTceUvB632gWD1NCxiKkQ=/fit-in/400x300/filters:strip_icc()/pic8000139.jpg)"
+img1: "![](1skullking.png)"
+img2: "![](2skullking.png)"
+img3: "![](3skullking.png)"
+rulebook:
+level: 1
+player:
+duration:
+tags:
 ---
 
 

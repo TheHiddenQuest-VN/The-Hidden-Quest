@@ -3,8 +3,19 @@ publish: true
 title: Feed The Kraken
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:02.886Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: feedkraken
+cover-img: "![](https://cf.geekdo-images.com/1I9spdDMuRzgM4EVV6BRiQ__itemrep/img/MgUT8UGKvzHzzLGkzi8EbbKdvv0=/fit-in/246x300/filters:strip_icc()/pic8775698.jpg)"
+img1: "![](https://cf.geekdo-images.com/Q8DYMaH56rBE-8TQPPSxqQ__imagepage/img/s4GaDofh23T-I2UNy-HVTfMAUns=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6894822.jpg)"
+img2: "![](https://cf.geekdo-images.com/EluiKmIS7_9IBsOldyfhdw__imagepage/img/JG9bhtGrjiFjtbNF9uE09MtEbzQ=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6785335.jpg)"
+img3: "![](https://cf.geekdo-images.com/ARGgLeBA2GWM0DKwjUZaLg__imagepage/img/Mjc-TBi2isxv5ZQY43aQ4jbYAhM=/fit-in/900x600/filters:no_upscale():strip_icc()/pic7172294.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

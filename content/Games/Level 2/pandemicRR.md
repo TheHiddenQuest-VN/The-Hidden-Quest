@@ -3,8 +3,19 @@ publish: true
 title: "Pandemic: Rapid Response"
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:13.781Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: pandemic
+cover-img: "![](https://cf.geekdo-images.com/iJl9vUgXHrldbYAhFG9u9A__itemrep@2x/img/Y83LC3MhOJxwMhH_xHX4ZsMZkaw=/fit-in/492x600/filters:strip_icc()/pic4766250.jpg)"
+img1: "![](https://cf.geekdo-images.com/S5SqTsHtiZJ2fZl78O8QcQ__imagepage/img/WqTALIDk-Z0igf1tryaq518fAVk=/fit-in/900x600/filters:no_upscale():strip_icc()/pic4758057.png)"
+img2: "![](https://cf.geekdo-images.com/ZhFyZd-NoAvWvLBzd9wu3Q__imagepage/img/Ihufj5r7PthmHy4GcRRnVG2-NQA=/fit-in/900x600/filters:no_upscale():strip_icc()/pic4758050.jpg)"
+img3: "![](https://cf.geekdo-images.com/z995rEx2GNBnxgyN9ENE4g__imagepage@2x/img/rJ6v_oYG4ZsQw580PHcVfHSO4IM=/fit-in/1800x1200/filters:strip_icc()/pic4856938.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

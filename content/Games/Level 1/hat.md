@@ -3,8 +3,19 @@ publish: true
 title: That Not A Hat
 created: 2026-12-11T12:27
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:34.919Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: hat
+cover-img: "![](https://cf.geekdo-images.com/y_8E6IhpFg5z-_9KHdQYYQ__itemrep@2x/img/sDT10WsHwFZ3IGO18_1LJSAtqNE=/fit-in/492x600/filters:strip_icc()/pic7386321.jpg)"
+img1: "![](https://cf.geekdo-images.com/wf5s4bQJ4A6dtsOflzPLqA__imagepage@2x/img/XGSaoKk15zVoD8KqHVnMgVxvS_4=/fit-in/1800x1200/filters:strip_icc()/pic8773522.jpg)"
+img2: "![](https://cf.geekdo-images.com/KhljgyoNNCC2s1RlD-zFYg__imagepage@2x/img/C285GnwNiLgepjy-3xJ8q_bTJ98=/fit-in/1800x1200/filters:strip_icc()/pic7584986.jpg)"
+img3: "![](https://cf.geekdo-images.com/zA9ll6Q657qzneUEfBt9aA__imagepage@2x/img/QpxVuoNQ0zIs_5zb_mYs15oQjy0=/fit-in/1800x1200/filters:strip_icc()/pic7584987.jpg)"
+rulebook:
+level: 1
+player:
+duration:
+tags:
 ---
 
 

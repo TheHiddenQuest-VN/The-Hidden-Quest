@@ -3,8 +3,19 @@ publish: true
 title: Kemet
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:38.471Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: kemet
+cover-img: "![](https://cf.geekdo-images.com/RmZjhy7_6REp8IaXh9Zqwg__itemrep@2x/img/pMdjPPoslGNIBEcvcTiY3bVM7do=/fit-in/492x600/filters:strip_icc()/pic3979527.jpg)"
+img1: "![](https://cf.geekdo-images.com/Mj33Vl1hmy8E-5SneR2jPQ__imagepage/img/Q9kmMHDlEPp9Y6XAao_TbV58JMY=/fit-in/900x600/filters:no_upscale():strip_icc()/pic1448728.jpg)"
+img2: "![](https://cf.geekdo-images.com/lnQixqL54EiEAxjiZgcTgg__imagepage/img/rGa-YxfbKoTSLAsjdfknrP0cXbM=/fit-in/900x600/filters:no_upscale():strip_icc()/pic1449642.jpg)"
+img3: "![](https://cf.geekdo-images.com/G2-sn62zl5FyPiYLiwKtUA__imagepage@2x/img/BT2p9XQjefXjHEvR0lC3ukhmV50=/fit-in/1800x1200/filters:strip_icc()/pic2252623.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

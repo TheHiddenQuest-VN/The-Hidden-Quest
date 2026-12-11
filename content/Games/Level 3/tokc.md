@@ -3,8 +3,19 @@ publish: true
 title: The Old King's Crown
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:50.267Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: tokc
+cover-img: "![](https://cf.geekdo-images.com/q3Qp4L-rU3VOW6fMAFUJnQ__itemrep@2x/img/PCLIvlDi7grS939CJ54nCCJxBK8=/fit-in/492x600/filters:strip_icc()/pic8937255.jpg)"
+img1: "![](1tokc.png)"
+img2: "![](2tokc.png)"
+img3: "![](3tokc.png)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

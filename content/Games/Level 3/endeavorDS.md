@@ -3,8 +3,19 @@ publish: true
 title: "Endeavor: Deep Sea"
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:35.884Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: endeavor
+cover-img: "![](https://cf.geekdo-images.com/wIbevITv9W79ELP8rEZoKA__itemrep/img/iSGn7egis5jFfnLDTjmpkR6CT_g=/fit-in/246x300/filters:strip_icc()/pic6996584.jpg)"
+img1: "![](https://cf.geekdo-images.com/z2nEgDoUi0i69orZIaK0tg__imagepage/img/7tHJhZdvfcJHkCpSllczcYq3WJc=/fit-in/900x600/filters:no_upscale():strip_icc()/pic7540924.png)"
+img2: "![](https://cf.geekdo-images.com/IE7B1BdoDvvBHeY8NAA6Sw__imagepage/img/79ogClp_fQCprmg5LaBAYAvS2YE=/fit-in/900x600/filters:no_upscale():strip_icc()/pic7514340.jpg)"
+img3: "![](https://cf.geekdo-images.com/eaTRcmmTon67eZklrvNDjg__imagepage/img/O_20Ba1rfW9JSurI3MmMtOjEffA=/fit-in/900x600/filters:no_upscale():strip_icc()/pic7509423.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

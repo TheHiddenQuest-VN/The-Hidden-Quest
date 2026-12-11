@@ -3,8 +3,19 @@ publish: true
 title: Liar's Dice
 created: 2026-12-11T12:27
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:39.423Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: liardice
+cover-img: "![](https://cf.geekdo-images.com/wX4cTWNjTG7XiGHGgSpiiw__itemrep@2x/img/jqv6Ta_SNfKqP7v_ZBym4gROf7o=/fit-in/492x600/filters:strip_icc()/pic8630033.png)"
+img1: "![](1liardice.png)"
+img2: "![](2liardice.png)"
+img3: "![](3liardice.png)"
+rulebook:
+level: 1
+player:
+duration:
+tags:
 ---
 
 

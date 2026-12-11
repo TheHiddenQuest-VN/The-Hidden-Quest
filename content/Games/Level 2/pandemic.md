@@ -3,8 +3,19 @@ publish: true
 title: Pandemic
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:13.777Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: pandemic
+cover-img: "![](https://cf.geekdo-images.com/S3ybV1LAp-8SnHIXLLjVqA__itemrep@2x/img/qnS9n-lo85ht2reXk7MsdbgeQfM=/fit-in/492x600/filters:strip_icc()/pic1534148.jpg)"
+img1: "![](https://cf.geekdo-images.com/KpSm2vNXTJlLIpB_qIbORQ__imagepage@2x/img/wdxkQI1XQCzuJ0rjEiP29SrkcMg=/fit-in/1800x1200/filters:strip_icc()/pic1553945.jpg)"
+img2: "![](https://cf.geekdo-images.com/UNydDAWpIqBS8NFY4m6XKQ__imagepage/img/Y_nZUXfx1i9lVJ_kmi0F6W_VpB4=/fit-in/900x600/filters:no_upscale():strip_icc()/pic300647.jpg)"
+img3: "![](https://cf.geekdo-images.com/oYCnSMGlb2L8VtIQ1z2uyQ__imagepage/img/Wh31qwRliFZ6tWUOZ7VotlWch6Y=/fit-in/900x600/filters:no_upscale():strip_icc()/pic474880.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

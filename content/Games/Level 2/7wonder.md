@@ -3,8 +3,19 @@ publish: true
 title: 7 Wonders
 created: 2026-12-11T12:28
 modified: 2026-12-11T14:15
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:49.198Z
+cssclasses: clear-hr
+updated: 2026-12-11T14:15
+series: 7wonder
+cover-img: "![](https://cf.geekdo-images.com/35h9Za_JvMMMtx_92kT0Jg__itemrep/img/EUlr4of74-i75S-jIrgNfaQ3M6Q=/fit-in/246x300/filters:strip_icc()/pic7149798.jpg)"
+img1: "![](https://cf.geekdo-images.com/Jrolw9KXQtjYYaZ2_L07iA__imagepage/img/JO-N72JoAhouxQRRADKxEUkK-jg=/fit-in/900x600/filters:no_upscale():strip_icc()/pic893619.jpg)"
+img2: "![](https://cf.geekdo-images.com/RhPldenr11tq6we1ugtfaQ__imagepage/img/ncorZ2u5crKz96yMq76TjZIl7Y4=/fit-in/900x600/filters:no_upscale():strip_icc()/pic905160.jpg)"
+img3: "![](https://cf.geekdo-images.com/xV3l02khMfL7Pzh3d82jzg__imagepage/img/hJ-OOozusEgNfeg5yV1Zt8o7-J8=/fit-in/900x600/filters:no_upscale():strip_icc()/pic2242878.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

@@ -3,8 +3,19 @@ publish: true
 title: "Kemet: Rise Of The Gods"
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:40.906Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: kemet
+cover-img: "![](https://cf.geekdo-images.com/CscJgYXwxJxaFVA8ucaXXA__itemrep@2x/img/mLVJ7jFt7GW-JXauBZVEwt8sFhQ=/fit-in/492x600/filters:strip_icc()/pic8956788.jpg)"
+img1: "![](https://cf.geekdo-images.com/p1Ijsklsg9_ML1clvGUKug__imagepage@2x/img/9o5jvXCOYncX0kcX0RH49NF8iT0=/fit-in/1800x1200/filters:strip_icc()/pic9142725.jpg)"
+img2: "![](https://cf.geekdo-images.com/uYxtlz9HjbjlKEn_sUD6PQ__imagepage@2x/img/q3Vw88TWoXOhYaZIh1ov-xc3OB0=/fit-in/1800x1200/filters:strip_icc()/pic9264794.jpg)"
+img3: "![](https://cf.geekdo-images.com/QE229orbE-ksit-Kgc27rQ__imagepage@2x/img/e2pXroimN2YlTs4ETgh2GI1DmEM=/fit-in/1800x1200/filters:strip_icc()/pic9071213.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

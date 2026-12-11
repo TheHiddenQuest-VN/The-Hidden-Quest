@@ -3,8 +3,19 @@ publish: true
 title: The Hunger
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:07.390Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: hunger
+cover-img: "![](https://cf.geekdo-images.com/P6xRtuVTPwR148SP4oIXGQ__itemrep@2x/img/9XfW98BYgrM7J4fFiALZJeswuMg=/fit-in/492x600/filters:strip_icc()/pic6218039.jpg)"
+img1: "![](https://cf.geekdo-images.com/83IHvD349Gwl3t0xQdaw1w__imagepage@2x/img/ZTFy16pCfFgoAKXX3PIFQWtUTgo=/fit-in/1800x1200/filters:strip_icc()/pic6457001.jpg)"
+img2: "![](https://cf.geekdo-images.com/LqmnfZzyBK75IR7N3VZ-xQ__imagepage@2x/img/Eig38JwXtFOy8EifXITVWnGaxRA=/fit-in/1800x1200/filters:strip_icc()/pic6428266.jpg)"
+img3: "![](https://cf.geekdo-images.com/qx0ke0gSWHs4ZBPLy2Y-wQ__imagepage@2x/img/KflkOyUNlZFT-TrKeKMRbT2uVb0=/fit-in/1800x1200/filters:strip_icc()/pic6474698.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

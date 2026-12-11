@@ -3,8 +3,19 @@ publish: true
 title: Merchant Of The Dark Road
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:43.971Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: MotDR
+cover-img: "![](https://cf.geekdo-images.com/m0097WIpBdC7tdA-mVi5Fw__itemrep@2x/img/xYwnKZzL3RlcENgjsx3w0xM6en0=/fit-in/492x600/filters:strip_icc()/pic5252479.png)"
+img1: "![](https://cf.geekdo-images.com/3qkwCT2ynCw9V4dwk7CogA__imagepage@2x/img/SfcVbKKi24Fj9LfKN5wXgRJFawQ=/fit-in/1800x1200/filters:strip_icc()/pic5441091.png)"
+img2: "![](https://cf.geekdo-images.com/Dc-YI2JxP9iRVlcb0EBQlg__imagepage@2x/img/RldheuZJenK-MsFQooLIwpdprEU=/fit-in/1800x1200/filters:strip_icc()/pic6769887.jpg)"
+img3: "![](https://cf.geekdo-images.com/IS9sy8323Fe-nEAX6ttCAw__imagepage/img/ueV0QG1G8EDQmeZOESLeXRLGG2s=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6161393.png)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

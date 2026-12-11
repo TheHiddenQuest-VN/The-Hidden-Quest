@@ -3,8 +3,19 @@ publish: true
 title: Bomb Busters
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:53.617Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: bombbuster
+cover-img: "![](https://cf.geekdo-images.com/HpGXIlt5i6T-0jbiQRReOg__itemrep@2x/img/A8_IHx1vZ0zRJVoFoKVorxp9IW0=/fit-in/492x600/filters:strip_icc()/pic8303080.png)"
+img1: "![](https://cf.geekdo-images.com/O-LjhYPl6hmRK4NbER-6XA__imagepage@2x/img/0djTFSdzCRmfXUX_-RKQj8sqnzs=/fit-in/1800x1200/filters:strip_icc()/pic8385269.jpg)"
+img2: "![](https://cf.geekdo-images.com/lCxKmrleQ9W-tdKAHVFIQA__imagepage@2x/img/VXW6yVytJwTpXX_WR0IIDlEOmbc=/fit-in/1800x1200/filters:strip_icc()/pic8776542.jpg)"
+img3: "![](https://cf.geekdo-images.com/_hrdg8z5Yu9VbR4z96Vzhw__imagepage@2x/img/m7lF_g6WqlFwFgYfdfubd44R9Fg=/fit-in/1800x1200/filters:strip_icc()/pic8776538.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

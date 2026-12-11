@@ -3,8 +3,19 @@ publish: true
 title: LUNA Capital
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:09.422Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: luna
+cover-img: "![](https://cf.geekdo-images.com/tsoRGi5tKQ5W2LeXDhb-cQ__itemrep/img/K07MfOEc6uIlBShc0DU_ui1eQLA=/fit-in/246x300/filters:strip_icc()/pic5977208.jpg)"
+img1: "![](https://cf.geekdo-images.com/5TchQ04g2_1J-iSM27vDig__imagepage/img/mT2rMeQgSY2c3WIWVA1FlzBTj2Q=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6364596.jpg)"
+img2: "![](https://cf.geekdo-images.com/7YVWfwVwMf0mtOjxMs1zug__imagepage/img/BHCLJhPRpX0uJl2hhvMjwsgxpN4=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6364597.jpg)"
+img3: "![](https://cf.geekdo-images.com/CM7R_HBXc7BTVTRzDv-kwg__imagepage/img/-iXEMpfZBX57T2oNAFD56ZepwlU=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6364595.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

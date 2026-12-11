@@ -3,8 +3,19 @@ publish: true
 title: "Unmatched: The Witcher – Realms Fall"
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:25.906Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: unmatch
+cover-img: "![](https://cf.geekdo-images.com/TksQfRZfS3cVO5qO7kTNsw__itemrep@2x/img/tOPjfgNy_ozElddzQQ0YvPOpvmk=/fit-in/492x600/filters:strip_icc()/pic8419452.jpg)"
+img1: "![](https://cf.geekdo-images.com/7n1celMKpDq2_12RxTQVNQ__imagepage/img/GgTyuGI1CUv97SRu_pNc1-VQE7k=/fit-in/900x600/filters:no_upscale():strip_icc()/pic8712590.png)"
+img2: "![](https://cf.geekdo-images.com/SV4jEWTETyn3BGzlOFhhuw__imagepage/img/oDzMRW555GAfIZT3b3RgbAfPwes=/fit-in/900x600/filters:no_upscale():strip_icc()/pic8868264.jpg)"
+img3: "![](https://cf.geekdo-images.com/T8EeFCckgNN3fXIecnOLRg__imagepage/img/XajzRJi9EwjSvPKZciv_eaN5xuo=/fit-in/900x600/filters:no_upscale():strip_icc()/pic8868265.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

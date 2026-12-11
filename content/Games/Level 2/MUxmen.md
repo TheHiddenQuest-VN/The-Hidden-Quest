@@ -3,8 +3,19 @@ publish: true
 title: "Marvel United: X-Men"
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:11.378Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: marvelunite
+cover-img: "![](https://cf.geekdo-images.com/McQXSQjyTtrqpGA77GSRxg__itemrep@2x/img/TEktzqu5DQCJFDxy8M_SoiCC5Dc=/fit-in/492x600/filters:strip_icc()/pic6245965.jpg)"
+img1: "![](https://cf.geekdo-images.com/dgjzIzBfQdeBdYGajAuwSA__imagepage@2x/img/SELz1Wnv4LgVO4y4fSGnWCVOFgA=/fit-in/1800x1200/filters:strip_icc()/pic6794217.jpg)"
+img2: "![](https://cf.geekdo-images.com/FrXGc6zpVM6ejOkwWLOKzQ__imagepage@2x/img/EZtn6LZ7f1SvjAAP0FpfqTtpz6o=/fit-in/1800x1200/filters:strip_icc()/pic6794220.jpg)"
+img3: "![](https://cf.geekdo-images.com/uIn4c5B0_5jBCXjGO4zdAg__imagepage@2x/img/cLiCvovfdtDu-J9KZPejTbf3_YU=/fit-in/1800x1200/filters:strip_icc()/pic6358744.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

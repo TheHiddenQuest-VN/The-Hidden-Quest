@@ -3,8 +3,19 @@ publish: true
 title: Command Of Nature
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:56.393Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: cmdnature
+cover-img: "![](https://cf.geekdo-images.com/2n-CNMTJ6cPEPaeAzKWCeg__itemrep@2x/img/NeCtTJe2XVAs1FNT9grUdSZIdf4=/fit-in/492x600/filters:strip_icc()/pic7570458.png)"
+img1: "![](https://cf.geekdo-images.com/b2aPfaIlk56hAGlZlrg90g__imagepage/img/fT5F5Ms1WC71YwHDUbCtXaNnUAU=/fit-in/900x600/filters:no_upscale():strip_icc()/pic9110840.jpg)"
+img2: "![](https://cf.geekdo-images.com/OAQqnQGwMUwhSj7omrTTLA__imagepage@2x/img/3R-GRNwYBFfMRiIeAX0bOb5cWX0=/fit-in/1800x1200/filters:strip_icc()/pic8446283.jpg)"
+img3: "![](https://cf.geekdo-images.com/tHVIARwYikROR1MB35SIIQ__imagepage/img/Mv3Nilzzgo4LBeUb8kKnUkpTSWA=/fit-in/900x600/filters:no_upscale():strip_icc()/pic9110838.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

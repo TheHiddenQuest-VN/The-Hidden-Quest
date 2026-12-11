@@ -3,8 +3,19 @@ publish: true
 title: Pandemic Hot Zone North American
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:13.779Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: pandemic
+cover-img: "![](https://cf.geekdo-images.com/U9OFkdvdz3cKe7d48iP65Q__itemrep@2x/img/K0c1KhDgX03blqkkyG7Y27pCXNE=/fit-in/492x600/filters:strip_icc()/pic5483300.png)"
+img1: "![](https://cf.geekdo-images.com/YO-Acq8HVozA0L1Ww47mdQ__imagepage/img/AEf_e1BclyJXRW-8uPMqUQrRTHM=/fit-in/900x600/filters:no_upscale():strip_icc()/pic8106401.jpg)"
+img2: "![](https://cf.geekdo-images.com/nfgj3k80GeYqcCEf8XcVqw__imagepage@2x/img/QyqARlKiOI4epDkRX8Fh6kWlzlk=/fit-in/1800x1200/filters:strip_icc()/pic5406727.jpg)"
+img3: "![](https://cf.geekdo-images.com/rLuAfpN6PHdTSFrjGTuCbQ__imagepage/img/tHLqRacIQOSNvcfFGU-4Qvp4ZMM=/fit-in/900x600/filters:no_upscale():strip_icc()/pic8477785.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

@@ -3,8 +3,19 @@ publish: true
 title: Planta Nubo
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:46.012Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: plantanubo
+cover-img: "![](https://cf.geekdo-images.com/FaQLuecDL7xhmQnRTdSqVw__itemrep@2x/img/q0Rp3ChloFR_KKQRxWTQGIPO7n4=/fit-in/492x600/filters:strip_icc()/pic8321325.jpg)"
+img1: "![](https://cf.geekdo-images.com/imuCHTr9vUJxNSOmwBfzXw__imagepage@2x/img/ZH5dDKj6la_oqYmhs5ro6TDGRuo=/fit-in/1800x1200/filters:strip_icc()/pic7778494.jpg)"
+img2: "![](https://cf.geekdo-images.com/nAVWdU6Qdz4-1aaX4pC3ag__imagepage@2x/img/zJUdVsfI0osNrfuRchDMByeChnk=/fit-in/1800x1200/filters:strip_icc()/pic7781560.jpg)"
+img3: "![](https://cf.geekdo-images.com/ZU1B189Op-bJJvysc_Wp9g__imagepage@2x/img/E6_wUapYJ_vDzPEByi4BudKgkKE=/fit-in/1800x1200/filters:strip_icc()/pic7781564.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

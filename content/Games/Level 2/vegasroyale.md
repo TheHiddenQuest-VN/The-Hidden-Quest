@@ -3,8 +3,19 @@ publish: true
 title: Las Vegas Royale
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:25.912Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: vegasroyale
+cover-img: "![](https://cf.geekdo-images.com/4BDkj75aMObXau8L08jX5w__itemrep@2x/img/DKRaZ6-1yn9E0GV5kzW0HKeszxQ=/fit-in/492x600/filters:strip_icc()/pic4673729.jpg)"
+img1: "![](https://cf.geekdo-images.com/Vmb94Nnb1wqQY_p6_2ED0Q__imagepage@2x/img/q5Nvr24ZJnXEWhvHMEAXRYyPWA8=/fit-in/1800x1200/filters:strip_icc()/pic4718431.jpg)"
+img2: "![](https://cf.geekdo-images.com/UVBpY6tmQyt577Go3qsCSQ__imagepage@2x/img/L26_ozI67zFmz6rqLbxUTaFg4Ow=/fit-in/1800x1200/filters:strip_icc()/pic4818363.jpg)"
+img3: "![](https://cf.geekdo-images.com/Un3fYkPLbMgNN688ZEbfdA__imagepage@2x/img/4K9hLFkVSDZ7Y5yRmTBOuCsqxdI=/fit-in/1800x1200/filters:strip_icc()/pic8082170.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

@@ -3,8 +3,19 @@ publish: true
 title: "Unmatched: Cobble & Fog"
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:24.201Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: unmatch
+cover-img: "![](https://cf.geekdo-images.com/iyIO6udRfIn0xM1rIxyO2g__itemrep@2x/img/IT_g0b10F0L-SaIpKaCy-Cu36kM=/fit-in/492x600/filters:strip_icc()/pic5056685.jpg)"
+img1: "![](https://cf.geekdo-images.com/HqeyY502hS6PD9VVb-_Yug__imagepage@2x/img/PPT9Crxa8vE5KL3lnpcgxz8AGRg=/fit-in/1800x1200/filters:strip_icc()/pic5955627.jpg)"
+img2: "![](https://cf.geekdo-images.com/TI95oFdfZ_cUbzZSVBZyAA__imagepage@2x/img/ru48eHC7s-UvyRGqxqIBsVvLvNc=/fit-in/1800x1200/filters:strip_icc()/pic5505841.jpg)"
+img3: "![](https://cf.geekdo-images.com/gMVjuc-6MEWrGF0e5ciocw__imagepage@2x/img/gIoTIin0VUk4X_111JHfWcxXRC8=/fit-in/1800x1200/filters:strip_icc()/pic5638424.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

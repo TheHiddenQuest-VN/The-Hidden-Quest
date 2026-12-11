@@ -3,8 +3,19 @@ publish: true
 title: "Star Wars Villainous: Power Of The Dark Side"
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:48.192Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: villainous
+cover-img: "![](https://cf.geekdo-images.com/aq9LGSoVavCJbhY2cOTUTg__itemrep@2x/img/0I5H6DgUoWtw7Uyvhq9Y4VRiK-Y=/fit-in/492x600/filters:strip_icc()/pic6741829.png)"
+img1: "![](https://cf.geekdo-images.com/jfx81IIjtuCCzMKDKWBTkg__imagepage@2x/img/i_3-8I5iC9hrBL6DoSKGtt-vUzg=/fit-in/1800x1200/filters:strip_icc()/pic6934419.png)"
+img2: "![](https://cf.geekdo-images.com/RBRZ9kjLz4sAdCvyp9ZdTg__imagepage@2x/img/q57LzvX6GV1pPu5vcHJ3HqFJ7Bk=/fit-in/1800x1200/filters:strip_icc()/pic7521340.jpg)"
+img3: "![](https://cf.geekdo-images.com/pWhVqxzv9UkSH3htCbGPLQ__imagepage@2x/img/937Nz8rAW1tsLaG37nNKXTigj-A=/fit-in/1800x1200/filters:strip_icc()/pic7521337.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

@@ -3,8 +3,19 @@ publish: true
 title: "Monopoly: 1880 Saigon"
 created: 2026-12-11T12:27
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:41.105Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: monopoly
+cover-img: "![](https://cf.geekdo-images.com/00y4L-d54rV23L-NONH02A__itemrep@2x/img/B4F6LuViajKLv6w9WvaxfwHpepQ=/fit-in/492x600/filters:strip_icc()/pic7659698.jpg)"
+img1: "![](1monopolySG.png)"
+img2: "![](2monopolySG.png)"
+img3: "![](3monopolySG.png)"
+rulebook:
+level: 1
+player:
+duration:
+tags:
 ---
 
 

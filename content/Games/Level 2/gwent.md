@@ -3,8 +3,19 @@ publish: true
 title: "Gwent: The Legendary Card Game"
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:05.041Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: gwent
+cover-img: "![](https://cf.geekdo-images.com/bLintO18LwPlMoA0DiC05Q__itemrep@2x/img/2lSVklnEnriOa-L1hE5tOA8-0tw=/fit-in/492x600/filters:strip_icc()/pic8954964.png)"
+img1: "![](1gwent.png)"
+img2: "![](2gwent.png)"
+img3: "![](3gwent.png)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

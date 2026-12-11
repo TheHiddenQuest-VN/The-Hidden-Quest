@@ -3,8 +3,19 @@ publish: true
 title: "Warhammer Quest: Darkwater"
 created: 2026-12-11T12:29
 modified: 2026-12-11T14:19
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:27.645Z
+cssclasses: clear-hr
+updated: 2026-12-11T14:19
+series: 40k
+cover-img: "![](https://cf.geekdo-images.com/Vl4JhZrXvZhVD05LYXxRjA__itemrep@2x/img/inRfgQQODmqL06s8zBxKyDtGa5E=/fit-in/492x600/filters:strip_icc()/pic9219970.jpg)"
+img1: "![](https://cf.geekdo-images.com/2ldl1C4MUNdbDB2ECaBFew__imagepage@2x/img/4cDyxnH58Rx-578zeE8IE1jzgR4=/fit-in/1800x1200/filters:strip_icc()/pic9350995.jpg)"
+img2: "![](https://cf.geekdo-images.com/b16DZIxKfGwETtXNvjm6HQ__imagepage@2x/img/TYLaNY_zBDqUKJUZtfyf9z2FadU=/fit-in/1800x1200/filters:strip_icc()/pic9350994.jpg)"
+img3: "![](https://cf.geekdo-images.com/dqmdbu5rt62QDcah-ifRQg__imagepage@2x/img/TaoCH9DPK4h_klPRYN2RJLOcneY=/fit-in/1800x1200/filters:strip_icc()/pic9489978.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

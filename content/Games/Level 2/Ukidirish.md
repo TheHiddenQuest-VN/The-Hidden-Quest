@@ -3,8 +3,19 @@ publish: true
 title: "Unlock!: Kids - Irish Folklore Trilogy"
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:24.194Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: unlock
+cover-img: "![](https://cf.geekdo-images.com/cP8Z5zT2yzQqpnnIW5_QdA__itemrep@2x/img/nk178VC9Bzzy9GWMJqek6CkTe_I=/fit-in/492x600/filters:strip_icc()/pic8413047.jpg)"
+img1: "![](1Ukidirish.png)"
+img2: "![](2Ukidirish.png)"
+img3: "![](3Ukidirish.png)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

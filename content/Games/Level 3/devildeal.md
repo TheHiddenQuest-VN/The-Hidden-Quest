@@ -3,8 +3,19 @@ publish: true
 title: Deal with the Devil
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:33.908Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: devildeal
+cover-img: "![](https://cf.geekdo-images.com/DNZyEyGSihEgliX9fZ2Beg__itemrep@2x/img/EEIfd_O8P_K_n_gAyr0TLYVByrs=/fit-in/492x600/filters:strip_icc()/pic6972703.jpg)"
+img1: "![](https://cf.geekdo-images.com/W54bIT3XW9BgfON8VrSBEQ__imagepage@2x/img/jVc9__A8LfFuJQOzGw_--jpTRwI=/fit-in/1800x1200/filters:strip_icc()/pic7081534.png)"
+img2: "![](https://cf.geekdo-images.com/2wHKS_Mh8rLCSIu6qIUmgA__imagepage@2x/img/Ky7cDJMziE9YPi_HQ6uqCoR2RUA=/fit-in/1800x1200/filters:strip_icc()/pic7108082.jpg)"
+img3: "![](https://cf.geekdo-images.com/niYt-qkLX0zV08GKpoCc0g__imagepage@2x/img/0kz-y-FKT4pbTvVIp4jNNT6cK7c=/fit-in/1800x1200/filters:strip_icc()/pic6989396.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

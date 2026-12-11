@@ -3,8 +3,19 @@ publish: true
 title: "Unlock!: Mythic Adventures"
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:25.909Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: unlock
+cover-img: "![](https://cf.geekdo-images.com/WS1Rfg-PUi8XB00iMJresw__itemrep@2x/img/6bY1uM4hnTZeKZhCyyFkIhvPpxk=/fit-in/492x600/filters:strip_icc()/pic5712544.jpg)"
+img1: "![](https://cf.geekdo-images.com/y77_rFb2qKgzg5gdM3v4vA__imagepage@2x/img/9ZcQcb7dy_0WRTRUmx3zDrSD4JQ=/fit-in/1800x1200/filters:strip_icc()/pic6184066.jpg)"
+img2: "![](https://cf.geekdo-images.com/5LxtyVOFj63RVCohn03jfQ__imagepage@2x/img/KFSydSVTlzX1cZJsInIkdWP2kEg=/fit-in/1800x1200/filters:strip_icc()/pic7137104.jpg)"
+img3: "![](https://cf.geekdo-images.com/aly9DxjktvQCk_BxFeIuuA__imagepage@2x/img/U-1HgndHoS39uO7R6_GImm7r8e4=/fit-in/1800x1200/filters:strip_icc()/pic8202832.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

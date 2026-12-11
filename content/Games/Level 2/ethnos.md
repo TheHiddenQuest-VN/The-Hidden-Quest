@@ -3,8 +3,19 @@ publish: true
 title: "Ethnos: 2nd Edition"
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:02.882Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: ethnos
+cover-img: "![](https://cf.geekdo-images.com/3pOKNbsS7iV-9foX1GPQFw__itemrep/img/W1JeLwdhvCnbP2kuWzz4_6MTiGI=/fit-in/246x300/filters:strip_icc()/pic8542015.jpg)"
+img1: "![](https://cf.geekdo-images.com/S0dwFyJykJ6uuyxfQenNvg__imagepage/img/xmRwo98UwMukPm87b4fqCDiuEQs=/fit-in/900x600/filters:no_upscale():strip_icc()/pic8535710.png)"
+img2: "![](https://cf.geekdo-images.com/xdXFtwVcAn7nGeom-il7DA__imagepage/img/RlSIoZtNjadVzLXS65lpboMBmuA=/fit-in/900x600/filters:no_upscale():strip_icc()/pic8517039.jpg)"
+img3: "![](https://cf.geekdo-images.com/dP1-GwwFbrI_KHNA6tWZng__imagepage/img/X8uiZP4mb0X79HiKigEHzmd0_r4=/fit-in/900x600/filters:no_upscale():strip_icc()/pic8517043.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

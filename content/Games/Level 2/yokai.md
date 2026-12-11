@@ -3,8 +3,19 @@ publish: true
 title: Yokai Carnival
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:27.643Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: yokai
+cover-img: "![](https://cf.geekdo-images.com/cri1aq5e9Qh7TRYuSU53_Q__itemrep@2x/img/9oKVMy_u7jm_JuNjReUt6RdKHfE=/fit-in/492x600/filters:strip_icc()/pic9669892.jpg)"
+img1: "![](https://cf.geekdo-images.com/bdv_EG82jsypfqyyGUIqOA__imagepage@2x/img/vlvclRoRg1ppGMbOyX36FB9beBM=/fit-in/1800x1200/filters:strip_icc()/pic9123061.jpg)"
+img2: "![](https://cf.geekdo-images.com/frk-rcbt3PlAAMyrYcYstQ__imagepage@2x/img/SPQmdT24Vc0hyoNp9Wuwzg-ThCA=/fit-in/1800x1200/filters:strip_icc()/pic9123064.jpg)"
+img3: "![](https://cf.geekdo-images.com/Ol5esWSXfZDxbkyl8AbpCg__imagepage@2x/img/rn5MtMLdnFiH4nugfwCY_mN58yw=/fit-in/1800x1200/filters:strip_icc()/pic9123062.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

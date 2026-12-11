@@ -3,8 +3,19 @@ publish: true
 title: "Disney Villainous: Evil Comes Prepared"
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:33.922Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: villainous
+cover-img: "![](https://cf.geekdo-images.com/iEfri2p4Vqh6QFIxc5IlCg__itemrep@2x/img/fADLgC4RujvgV5bJ3VyGtWPRWgw=/fit-in/492x600/filters:strip_icc()/pic4849477.jpg)"
+img1: "![](https://cf.geekdo-images.com/Ha5ZstmTRkjL3ine1bxrPw__imagepage@2x/img/Se2hbujFwSnePI9MSpvWXlEkOBw=/fit-in/1800x1200/filters:strip_icc()/pic4849479.jpg)"
+img2: "![](https://cf.geekdo-images.com/-k9BYpR_2JqTRoFZE51cFw__imagepage@2x/img/V_0U1pozVDyMt3r2X04DT5jPLWw=/fit-in/1800x1200/filters:strip_icc()/pic5613868.jpg)"
+img3: "![](https://cf.geekdo-images.com/R3Dmau6XVLAst4Gt7ib-hw__imagepage@2x/img/4fn_J4gyBOaX0LGXoMKCHUXvgkE=/fit-in/1800x1200/filters:strip_icc()/pic6269122.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

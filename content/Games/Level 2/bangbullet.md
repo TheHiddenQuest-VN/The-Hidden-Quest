@@ -3,8 +3,19 @@ publish: true
 title: BANG! The Bullet!
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:49.207Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: bang
+cover-img: "![](https://cf.geekdo-images.com/omqNXDxHuFcizPoSm79ADA__itemrep@2x/img/5HC8Tp40XLVQ1b9dD1l-tmvbovU=/fit-in/492x600/filters:strip_icc()/pic3835714.jpg)"
+img1: "![](https://cf.geekdo-images.com/D8cWfpC1l_DKw-eR_ScEQA__imagepage/img/7ztZfJpuUV5XgRlmhavWulTfFSI=/fit-in/900x600/filters:no_upscale():strip_icc()/pic279365.jpg)"
+img2: "![](https://cf.geekdo-images.com/VSrMuV734-j2R7QVHdLjHw__imagepage@2x/img/55c0ySDDqy7-oxPPWqZ97p80glU=/fit-in/1800x1200/filters:strip_icc()/pic267742.jpg)"
+img3: "![](https://cf.geekdo-images.com/XVbkxTVpaN5LN8IVN-OMtw__imagepage@2x/img/UIgW2nKc1dJERXSkYunV7JrbIms=/fit-in/1800x1200/filters:strip_icc()/pic1238286.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

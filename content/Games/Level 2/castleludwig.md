@@ -3,8 +3,19 @@ publish: true
 title: Castles Of Mad King Ludwig
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:53.625Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: castleludwig
+cover-img: "![](https://cf.geekdo-images.com/jVAMlNeDMVZakxJPy-lDrQ__itemrep@2x/img/DWCzLExGwIDiT-SSRV44QfC2CWg=/fit-in/492x600/filters:strip_icc()/pic7229993.jpg)"
+img1: "![](1castleludwig.png)"
+img2: "![](2castleludwig.png)"
+img3: "![](3castleludwig.png)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

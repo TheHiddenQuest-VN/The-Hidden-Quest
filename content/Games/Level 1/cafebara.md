@@ -3,8 +3,19 @@ publish: true
 title: Cafe Baras
 created: 2026-12-11T12:27
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:29.054Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: cafebara
+cover-img: "![](https://cf.geekdo-images.com/sV-BgLSSo1L6C0m8fqF98w__itemrep@2x/img/s9GV7VnYwr2Gp55toyXiNtoDa6g=/fit-in/492x600/filters:strip_icc()/pic7899404.jpg)"
+img1: "![](1cafebara.png)"
+img2: "![](2cafebara.png)"
+img3: "![](3cafebara.png)"
+rulebook:
+level: 1
+player:
+duration:
+tags:
 ---
 
 

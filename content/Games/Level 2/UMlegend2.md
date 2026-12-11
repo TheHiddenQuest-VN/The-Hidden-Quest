@@ -3,8 +3,19 @@ publish: true
 title: "Unmatched: Battle of Legends, Volume Two"
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:25.902Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: unmatch
+cover-img: "![](https://cf.geekdo-images.com/_N9ueJu-Vaq656p7HSI9sw__itemrep@2x/img/GVyEbOw63bwuZe9ym6VUa45aK74=/fit-in/492x600/filters:strip_icc()/pic6267930.jpg)"
+img1: "![](https://cf.geekdo-images.com/dRiu_cIZ596E7v4PLkOlQw__imagepage@2x/img/oWetHCYECZmfea6VYOg-SqyRh_Q=/fit-in/1800x1200/filters:strip_icc()/pic6400425.jpg)"
+img2: "![](https://cf.geekdo-images.com/54H2gDabs-Kw1KpztZvXPQ__imagepage@2x/img/mPAzgHfsYSKCUGtSTChyHbTVqeY=/fit-in/1800x1200/filters:strip_icc()/pic8643737.jpg)"
+img3: "![](https://cf.geekdo-images.com/vu6qiqGFS8sIoorV3KD_Vw__imagepage@2x/img/Nb7hj2b6HJKZG3iPHdHuwW4pDLM=/fit-in/1800x1200/filters:strip_icc()/pic6856032.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

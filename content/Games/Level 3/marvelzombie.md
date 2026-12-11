@@ -3,8 +3,19 @@ publish: true
 title: Marvel Zombie Hungry Pleged
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:40.912Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: marvelzombie
+cover-img: "![](https://cf.geekdo-images.com/1nxn5PtVk-cbS3tHDg4Xlg__itemrep@2x/img/hfHl89tF4Uekk0AThGVvddNBtKk=/fit-in/492x600/filters:strip_icc()/pic6619019.jpg)"
+img1: "![](https://cf.geekdo-images.com/cNq5iLRGeXslPlaFcbbbtw__imagepage@2x/img/UyAKsO8MsBKPlImSzd61a0NBeqo=/fit-in/1800x1200/filters:strip_icc()/pic8457952.jpg)"
+img2: "![](https://cf.geekdo-images.com/kY4vU_hxoRHVF0HyajljWQ__imagepage/img/aotbNfdF7iCer9XQ-U2ZUZk5PeI=/fit-in/900x600/filters:no_upscale():strip_icc()/pic7250376.jpg)"
+img3: "![](https://cf.geekdo-images.com/e3oSJlkyESXGIxSHIKcVFQ__imagepage@2x/img/V_7YLE5r3Rbt8mzogYeme97eJz0=/fit-in/1800x1200/filters:strip_icc()/pic9605043.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

@@ -3,8 +3,19 @@ publish: true
 title: Orapa Space
 created: 2026-12-11T12:27
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:41.109Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: opara
+cover-img: "![](https://cf.geekdo-images.com/o6x7F1SQFiBaPkTCzP7_6Q__itemrep@2x/img/PEAbCj4UwW8cm6emw7JHe8H8WPg=/fit-in/492x600/filters:strip_icc()/pic9266636.jpg)"
+img1: "![](https://cf.geekdo-images.com/RhTKOwvFo4GrLVmba--XbA__imagepage@2x/img/GxPs7Hg94zoMYqPb_NLMUWSKoVw=/fit-in/1800x1200/filters:strip_icc()/pic9462712.jpg)"
+img2: "![](https://cf.geekdo-images.com/MPgRq7U5NFt9Yb3Stlkjwg__imagepage@2x/img/n7_tgvsCBzbkwVP467nxZMGmGk0=/fit-in/1800x1200/filters:strip_icc()/pic9447217.jpg)"
+img3: "![](https://cf.geekdo-images.com/kslwhoqmB_IUZOneMS_pHw__imagepage@2x/img/kNMbumh3Vpsm8lvm1--Lq1l4ark=/fit-in/1800x1200/filters:strip_icc()/pic9289884.jpg)"
+rulebook:
+level: 1
+player:
+duration:
+tags:
 ---
 
 

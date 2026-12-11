@@ -3,8 +3,19 @@ publish: true
 title: Point City
 created: 2026-12-11T12:27
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:42.877Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: point
+cover-img: "![](https://cf.geekdo-images.com/-wcx_m4j86mTFAJ_kWz8eA__itemrep@2x/img/Qwsw610cmQAwCiQ1O08DFmMBWA4=/fit-in/492x600/filters:strip_icc()/pic6998174.jpg)"
+img1: "![](https://cf.geekdo-images.com/am_aI1-vHcZRFVbwjsjo8g__imagepage@2x/img/uUUrr34uoodN6fBy4isBj1ms2gM=/fit-in/1800x1200/filters:strip_icc()/pic8178021.jpg)"
+img2: "![](https://cf.geekdo-images.com/aP9XfMfh_u9SlhUn-BbHLA__imagepage@2x/img/sL0nPo3QZtQlzCZ52wKOuL7VCTA=/fit-in/1800x1200/filters:strip_icc()/pic8469551.jpg)"
+img3: "![](https://cf.geekdo-images.com/Rtdd3n51UUQ3vN0bkjRR4Q__imagepage@2x/img/HSKPphyLaKG_FIfMHvyPDVVMemM=/fit-in/1800x1200/filters:strip_icc()/pic7404267.jpg)"
+rulebook:
+level: 1
+player:
+duration:
+tags:
 ---
 
 

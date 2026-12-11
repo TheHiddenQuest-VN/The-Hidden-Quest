@@ -3,8 +3,10 @@ publish: true
 title: Welcome to The Hidden Quest
 created: 2026-09-27T00:16
 modified: 2026-10-09T01:57
+published: 2026-10-09T10:49:42.420Z
 cssclasses:
   - clear-hr
+updated: 2026-10-09T01:57
 ---
 
 

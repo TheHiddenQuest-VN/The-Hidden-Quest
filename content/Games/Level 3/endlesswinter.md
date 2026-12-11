@@ -3,8 +3,19 @@ publish: true
 title: "Endless Winter: Paleoamericans"
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:35.885Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: endlesswinter
+cover-img: "![](https://cf.geekdo-images.com/TFX_awTwbJxoG74GtRHytw__itemrep/img/AitBcvkqfNZWyrE-fp-rVKnrklA=/fit-in/246x300/filters:strip_icc()/pic5624523.jpg)"
+img1: "![](https://cf.geekdo-images.com/DkbzLVUXuh8cqFMzFZRhEA__imagepage/img/A71LWuhq4CNVpSVV88B4h2gQjXA=/fit-in/900x600/filters:no_upscale():strip_icc()/pic7046304.jpg)"
+img2: "![](https://cf.geekdo-images.com/1aEiWtAA2JQ51UX-iUDrEw__imagepage/img/WOwj7puoE1dOcDW1tUT7h4wDg7w=/fit-in/900x600/filters:no_upscale():strip_icc()/pic7046311.jpg)"
+img3: "![](https://cf.geekdo-images.com/IZ5477V8g3kFfrQfX-kFOA__imagepage/img/u_vceLGOmFlJOcgDQv0KeyK4a2M=/fit-in/900x600/filters:no_upscale():strip_icc()/pic5746728.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

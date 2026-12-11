@@ -3,8 +3,19 @@ publish: true
 title: Excalibur
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:02.883Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: excalibur
+cover-img: "![](https://cf.geekdo-images.com/CKNRCpGY0SwKG-W3Dw4WAQ__itemrep@2x/img/1GfKM-p7Yamof7GK6PC0_Fuy7z8=/fit-in/492x600/filters:strip_icc()/pic8922385.png)"
+img1: "![](1excalibur.png)"
+img2: "![](2excalibur.png)"
+img3: "![](3excalibur.png)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

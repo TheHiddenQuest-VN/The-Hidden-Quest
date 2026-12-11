@@ -3,8 +3,19 @@ publish: true
 title: "Tekhenu: Obelisk Of The Sun"
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:48.195Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: tekhenu
+cover-img: "![](https://cf.geekdo-images.com/CBLtzgG8zsqDkUZ_hN5-ew__itemrep@2x/img/FbB5r267g_IYH8g5Ul_RGte1_BI=/fit-in/492x600/filters:strip_icc()/pic5313583.jpg)"
+img1: "![](https://cf.geekdo-images.com/SdPUo-W9ZXXuMtCCyeDRLg__imagepage@2x/img/PAHtKoYTPkGogTRbJ8CW9bbLk78=/fit-in/1800x1200/filters:strip_icc()/pic5574976.jpg)"
+img2: "![](https://cf.geekdo-images.com/unTmiiZWDB6H9nPEaP_iPA__imagepage@2x/img/LEf_XO-u88wed3-gruk2HYohKq8=/fit-in/1800x1200/filters:strip_icc()/pic5425654.jpg)"
+img3: "![](https://cf.geekdo-images.com/iccPgN4oIBK-GapJrg2odA__imagepage@2x/img/kt4vKotkdugiIMuI-bzxJNmj7ws=/fit-in/1800x1200/filters:strip_icc()/pic5425655.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

@@ -3,8 +3,19 @@ publish: true
 title: River Dragon
 created: 2026-12-11T12:27
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:42.881Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: riverdragon
+cover-img: "![](https://cf.geekdo-images.com/DXA__BmtPAOfEyH9m_dvKQ__itemrep@2x/img/-tNuWIPJhydIZkd-MUBNr1Ux9lA=/fit-in/492x600/filters:strip_icc()/pic1374907.jpg)"
+img1: "![](1riverdragon.png)"
+img2: "![](2riverdragon.png)"
+img3: "![](3riverdragon.png)"
+rulebook:
+level: 1
+player:
+duration:
+tags:
 ---
 
 

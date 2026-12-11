@@ -3,8 +3,19 @@ publish: true
 title: "Marvel Villainous: Infinite Power"
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:43.974Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: villainous
+cover-img: "![](https://cf.geekdo-images.com/tZN9xSmobQLvGBW7wOW3aA__itemrep@2x/img/QDb64dT9bbhowsbgOTbdiTvNIYQ=/fit-in/492x600/filters:strip_icc()/pic5239853.jpg)"
+img1: "![](https://cf.geekdo-images.com/zhx4NwOL44jy2ApCMlOnHw__imagepage/img/8HcdbNXQWfmVjkY3F75Ke5j5UHc=/fit-in/900x600/filters:no_upscale():strip_icc()/pic5518291.jpg)"
+img2: "![](https://cf.geekdo-images.com/tlAaHnfRhedxkRQ3YLYPzQ__imagepage/img/nAaxy4yaFNbWM5crwa1bFHwwXSo=/fit-in/900x600/filters:no_upscale():strip_icc()/pic5518289.jpg)"
+img3: "![](https://cf.geekdo-images.com/WonA9ow9x5wfNpfApDaZqg__imagepage/img/lrQyFPwpNaCaPCgu7D0_ygQCEx0=/fit-in/900x600/filters:no_upscale():strip_icc()/pic5518286.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

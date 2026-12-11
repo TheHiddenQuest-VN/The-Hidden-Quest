@@ -3,8 +3,19 @@ publish: true
 title: Kemet Blood And Sand
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:40.904Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: kemet
+cover-img: "![](https://cf.geekdo-images.com/IU-az-0jlIpoUxDHCCclNw__itemrep/img/hk01l3YMGIwS85fFnHjmaonYmnM=/fit-in/246x300/filters:strip_icc()/pic6230640.jpg)"
+img1: "![](https://cf.geekdo-images.com/Uyk1HLhCbZKpENMwANqqsw__imagepage@2x/img/7BY1oCBd-H0BCgSa-ezPdayeQbs=/fit-in/1800x1200/filters:strip_icc()/pic6546466.jpg)"
+img2: "![](https://cf.geekdo-images.com/ryOsyy5uRup6a7cyn8GPYg__imagepage@2x/img/QHQAxQtfz-PS5orkC4HPjay0FaE=/fit-in/1800x1200/filters:strip_icc()/pic6979835.jpg)"
+img3: "![](https://cf.geekdo-images.com/yYCXX9DL05Q3_vRp0zyJEQ__imagepage@2x/img/6JBsI3y1M16T_-f_mTeCEa-5Wig=/fit-in/1800x1200/filters:strip_icc()/pic6610712.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

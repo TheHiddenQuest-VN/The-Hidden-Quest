@@ -3,8 +3,19 @@ publish: true
 title: Bunny Kingdom
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:53.621Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: bunnykingdom
+cover-img: "![](https://cf.geekdo-images.com/Noz8-u1ba828WUv69pTXKg__itemrep@2x/img/MzQEDmqsDAzBb-Hnobmmu656yeY=/fit-in/492x600/filters:strip_icc()/pic3613444.jpg)"
+img1: "![](https://cf.geekdo-images.com/JGhZdRJOL-k0HWfwUgic6A__imagepage@2x/img/ZLix5RcKTEt2-hTbkLcFQyvSTdg=/fit-in/1800x1200/filters:strip_icc()/pic3573760.jpg)"
+img2: "![](https://cf.geekdo-images.com/O2UiL9dLULipvh6RneUGXg__imagepage@2x/img/jPMSUUG6DNJlkh79nf_ld8GRnkI=/fit-in/1800x1200/filters:strip_icc()/pic5479058.jpg)"
+img3: "![](https://cf.geekdo-images.com/SKwghQcALLn_maz69Bohgg__imagepage@2x/img/lgOCxDaxfCCKXebld81MBDsj79U=/fit-in/1800x1200/filters:strip_icc()/pic3813298.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

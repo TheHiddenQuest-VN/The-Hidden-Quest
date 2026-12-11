@@ -3,8 +3,19 @@ publish: true
 title: Unlock! Heroic Adventures
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:22.402Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: unlock
+cover-img: "![](https://cf.geekdo-images.com/biw1DYvUdQ4-ZgIOtUDqhQ__itemrep@2x/img/9avN4pJI0lzZ5fkTaxBBhZ9aX4s=/fit-in/492x600/filters:strip_icc()/pic4432319.jpg)"
+img1: "![](https://cf.geekdo-images.com/Dks7mw8erYSnlEaBAML8qg__imagepage/img/s_rz6rOutyIB4WM1DLPYtxrnyhU=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6218916.jpg)"
+img2: "![](https://cf.geekdo-images.com/7IG6WhsITJR-OWIkn9t1WQ__imagepage/img/zIzo1fTmms2JkGNnQf_JbT-t9eA=/fit-in/900x600/filters:no_upscale():strip_icc()/pic4752070.png)"
+img3: "![](https://cf.geekdo-images.com/9gPXZaMX4mPm5DGbFURt2Q__imagepage/img/NBwyjCqHykvsJD5r-W35QiVpbb0=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6218918.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

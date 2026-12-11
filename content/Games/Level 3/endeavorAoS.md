@@ -3,8 +3,19 @@ publish: true
 title: "Endeavor: Age Of Sail"
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:35.883Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: endeavor
+cover-img: "![](https://cf.geekdo-images.com/YXYqQZ05gC9kNlgX7cbR8g__itemrep/img/OJLjXnxSIVorhg1jfc9VsLXAcbo=/fit-in/246x300/filters:strip_icc()/pic3913274.jpg)"
+img1: "![](https://cf.geekdo-images.com/0fgRafUrcL5K3oicSlDK0g__imagepage/img/JuYU9nun42UnoXvcumIwLD904RE=/fit-in/900x600/filters:no_upscale():strip_icc()/pic3973039.jpg)"
+img2: "![](https://cf.geekdo-images.com/LVsQ2wEzTzvZSJWvcdaNZg__imagepage/img/CaS4ypCPBLaMshsF2Z69LOMttY8=/fit-in/900x600/filters:no_upscale():strip_icc()/pic4007969.jpg)"
+img3: "![](https://cf.geekdo-images.com/-s1jUw9O1BN2C4Bot80Paw__imagepage/img/HJQjjgvU9AYV4f8HhXzQ6u_nNXY=/fit-in/900x600/filters:no_upscale():strip_icc()/pic4007972.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

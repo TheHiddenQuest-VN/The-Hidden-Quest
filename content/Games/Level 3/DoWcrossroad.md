@@ -3,8 +3,19 @@ publish: true
 title: "Dead Of Winter: A Crossroads Game"
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:33.912Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: deadwinter
+cover-img: "![](https://cf.geekdo-images.com/g4mV4BH-ZrhMUVgil-yV1A__itemrep@2x/img/vXktIApLx5WuwrkU-kwHGFZ5WP0=/fit-in/492x600/filters:strip_icc()/pic3016500.jpg)"
+img1: "![](https://cf.geekdo-images.com/YRb4tIpSs8oBtpQ8QCvTlw__imagepage@2x/img/Dywbt-aYaemnb9KhyW7nojcbTHg=/fit-in/1800x1200/filters:strip_icc()/pic2226560.jpg)"
+img2: "![](https://cf.geekdo-images.com/AUYxhDB6Eos-WoDA5fCjKw__imagepage@2x/img/x63zloIHxw8EwFO5NlrBHf5LdqA=/fit-in/1800x1200/filters:strip_icc()/pic2035585.jpg)"
+img3: "![](https://cf.geekdo-images.com/FgTsGYzuRvbgX-kZ6r88xQ__imagepage@2x/img/d0a_vlKEqblRlknR2t-rI2-mdzU=/fit-in/1800x1200/filters:strip_icc()/pic2199436.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

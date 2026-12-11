@@ -3,8 +3,19 @@ publish: true
 title: test
 created: 2026-12-11T14:45
 modified: 2026-12-11T14:46
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:48:32.074Z
+cssclasses: clear-hr
+updated: 2026-12-11T14:46
+series:
+cover-img: https://cf.geekdo-images.com/x3zxjr-Vw5iU4yDPg70Jgw__itemrep@2x/img/2FLfeGWkuKb1KEkjl1fO9MFsdHQ=/fit-in/492x600/filters:strip_icc()/pic3490053.jpg
+img1:
+img2:
+img3:
+rulebook:
+level: 1
+player:
+duration:
+tags:
 ---
 
 

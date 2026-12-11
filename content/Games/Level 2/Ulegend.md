@@ -3,8 +3,19 @@ publish: true
 title: Unlock! Legendary Adventures
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:24.196Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: unlock
+cover-img: "![](https://cf.geekdo-images.com/lwnC8d3_U79GXXlIJGQsrw__itemrep@2x/img/7IBFnBinkiotpc2JjfGe_koFeKA=/fit-in/492x600/filters:strip_icc()/pic6154665.png)"
+img1: "![](https://cf.geekdo-images.com/tBk0IsC6dnpBHFh1tOmmGQ__imagepage@2x/img/kuSmABSwQSEtFHDeWgHe5LPidSg=/fit-in/1800x1200/filters:strip_icc()/pic6214607.png)"
+img2: "![](https://cf.geekdo-images.com/mVmPPu9e5XbqJBX52TTY5g__imagepage@2x/img/9RtFDqXOA7zTGRfDC8HWqlafxGE=/fit-in/1800x1200/filters:strip_icc()/pic7210770.jpg)"
+img3: "![](https://cf.geekdo-images.com/yaVN_y4RB4pGEg1MxFzJmw__imagepage@2x/img/tqlYcvCNiPw8J6SvsUA_QBTdegw=/fit-in/1800x1200/filters:strip_icc()/pic6214618.png)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

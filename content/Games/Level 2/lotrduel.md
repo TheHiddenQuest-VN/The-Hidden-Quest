@@ -3,8 +3,19 @@ publish: true
 title: "The Lord Of The Rings: Duel For Middle-earth"
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:09.421Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: lotr
+cover-img: "![](https://cf.geekdo-images.com/EybxJlUc9rz7F7HVFLqsdw__itemrep@2x/img/ZBaZuEF91caDnlhi2mmr48mwuZ4=/fit-in/492x600/filters:strip_icc()/pic8378939.jpg)"
+img1: "![](1lotrduel.png)"
+img2: "![](2lotrduel.png)"
+img3: "![](3lotrduel.png)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

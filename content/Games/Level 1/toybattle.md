@@ -3,8 +3,19 @@ publish: true
 title: Toy Battle
 created: 2026-12-11T12:27
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:46.944Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: toybattle
+cover-img: "![](https://cf.geekdo-images.com/GuhpuTKFteZEIhPTFvEpJw__itemrep@2x/img/NWkiaHnXyhEMhwGbnh2hlmdvPcE=/fit-in/492x600/filters:strip_icc()/pic8589750.jpg)"
+img1: "![](1toybattle.png)"
+img2: "![](2toybattle.png)"
+img3: "![](3toybattle.png)"
+rulebook:
+level: 1
+player:
+duration:
+tags:
 ---
 
 

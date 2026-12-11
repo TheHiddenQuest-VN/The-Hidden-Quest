@@ -3,8 +3,19 @@ publish: true
 title: Money!
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:11.374Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: money
+cover-img: "![](https://cf.geekdo-images.com/spgIw75EFPR1TViSoe0Sgg__itemrep@2x/img/B3Mk0Nj8PHFAVoVr9sF759ioCAw=/fit-in/492x600/filters:strip_icc()/pic8469504.jpg)"
+img1: "![](1money.png)"
+img2: "![](2money.png)"
+img3: "![](3money.png)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

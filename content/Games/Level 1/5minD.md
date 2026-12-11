@@ -3,8 +3,19 @@ publish: true
 title: 5-Minute Dungeon
 created: 2026-12-11T12:27
 modified: 2026-12-11T14:15
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:26.870Z
+cssclasses: clear-hr
+updated: 2026-12-11T14:15
+series: 5phut
+cover-img: "![](https://cf.geekdo-images.com/uR7RqGbua7h_Z74fmz_-ng__itemrep/img/RNSZNm6jje9ttQI59g6yzB5nBug=/fit-in/246x300/filters:strip_icc()/pic9630053.jpg)"
+img1: "![](15minD.png)"
+img2: "![](25minD.png)"
+img3: "![](35minD.png)"
+rulebook:
+level: 1
+player:
+duration:
+tags:
 ---
 
 

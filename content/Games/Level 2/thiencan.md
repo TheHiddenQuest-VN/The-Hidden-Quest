@@ -3,8 +3,19 @@ publish: true
 title: Thiên Can Địa Chi
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:22.394Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: thiencan
+cover-img: "![](https://cf.geekdo-images.com/uzcybDGqi12h177wZrB5oA__itemrep@2x/img/QEqTuKBLHArx8DIXL17SP8cAdLQ=/fit-in/492x600/filters:strip_icc()/pic9370998.png)"
+img1: "![](https://cf.geekdo-images.com/BpoEWyFSmS8l2UsdF-FEjA__imagepage@2x/img/mv12A8J2RbI0x65WXEu-zGneNLk=/fit-in/1800x1200/filters:strip_icc()/pic9027263.jpg)"
+img2: "![](https://cf.geekdo-images.com/u88toTCs8ZasrLax9DElOg__imagepage@2x/img/IU8bl1nPCjpQNIHizqHv3g1T9bk=/fit-in/1800x1200/filters:strip_icc()/pic9027265.jpg)"
+img3: "![](https://cf.geekdo-images.com/nRI3SzlWsmCn6vZAM-wnMw__imagepage@2x/img/tJnbkJ1OH1evh8KETukjkJUWrYk=/fit-in/1800x1200/filters:strip_icc()/pic9699665.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

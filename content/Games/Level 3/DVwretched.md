@@ -3,8 +3,19 @@ publish: true
 title: "Disney Villainous: Perfectly Wretched"
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:35.879Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: villainous
+cover-img: "![](https://cf.geekdo-images.com/luhDc_P5vImhEiiwVt8IgA__itemrep@2x/img/kjoyPfLyKYfsbN2CFx3U3bs03q0=/fit-in/492x600/filters:strip_icc()/pic5172286.png)"
+img1: "![](https://cf.geekdo-images.com/vg8-UYaQgo-75n1HQ4R8zw__imagepage@2x/img/69CAArN7_mz1EbVCcqEGGw7XstQ=/fit-in/1800x1200/filters:strip_icc()/pic5172287.png)"
+img2: "![](https://cf.geekdo-images.com/Y-ysZnFGSB-9VqfKqU2LEQ__imagepage/img/NvTEsWUr3pB_dZYjgvFOQlU5d64=/fit-in/900x600/filters:no_upscale():strip_icc()/pic5190419.jpg)"
+img3: "![](https://cf.geekdo-images.com/_Z-nE9_NC6HkWoVFDTY81Q__imagepage@2x/img/--eD_bK0MUJtp7O3Ibpf2zL8wLw=/fit-in/1800x1200/filters:strip_icc()/pic5172323.png)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

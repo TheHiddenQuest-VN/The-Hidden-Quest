@@ -3,8 +3,19 @@ publish: true
 title: "Stardew Valley: The Board Game"
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:48.191Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: stardew
+cover-img: "![](https://cf.geekdo-images.com/X1oNtZV5H5BxtxlsTGIsHA__itemrep@2x/img/aeiA5_b0pt8chca4nl0nUPE6P5Q=/fit-in/492x600/filters:strip_icc()/pic6037615.png)"
+img1: "![](1stardew.png)"
+img2: "![](2stardew.png)"
+img3: "![](3stardew.png)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

@@ -3,8 +3,19 @@ publish: true
 title: "Pandemic: Contagion"
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:13.778Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: pandemic
+cover-img: "![](https://cf.geekdo-images.com/xzvsFlkgqol2UPF_qxKBFQ__itemrep/img/hS8BUVRMPM-mcsjtpoZiDj_6mcI=/fit-in/246x300/filters:strip_icc()/pic2037506.png)"
+img1: "![](https://cf.geekdo-images.com/PcxLBYMOE22RWixBCX7GZg__imagepage/img/XussE_d3-cQnN-JtbG4FueytTXs=/fit-in/900x600/filters:no_upscale():strip_icc()/pic2677984.jpg)"
+img2: "![](https://cf.geekdo-images.com/XtlKy5pNmo2ZcF59KLi3Mg__imagepage/img/PZxVNRS_VMzfPJh2V5-pjDvn7Us=/fit-in/900x600/filters:no_upscale():strip_icc()/pic2677982.jpg)"
+img3: "![](https://cf.geekdo-images.com/BQMWQ0HNECeYt8gCNDTGjQ__imagepage/img/a-am0HZJAkmJt0JL0ZpuRo0r9AI=/fit-in/900x600/filters:no_upscale():strip_icc()/pic2208501.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

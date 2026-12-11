@@ -3,8 +3,19 @@ publish: true
 title: Finspan
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:02.888Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: span
+cover-img: "![](https://cf.geekdo-images.com/BBefMnVYBDS3EbJ9fPaC8A__itemrep/img/mmniSf1ufwVfPi_b6g-ifliY4C0=/fit-in/246x300/filters:strip_icc()/pic8634453.jpg)"
+img1: "![](https://cf.geekdo-images.com/4pTwsFvXYQd24vblqaC7wg__imagepage/img/yjxepQCnw7BMVXwoWhEKyVAD0qY=/fit-in/900x600/filters:no_upscale():strip_icc()/pic8634498.jpg)"
+img2: "![](https://cf.geekdo-images.com/9v3A2xaoMJxF42OZZNiBiw__imagepage/img/N7W9_QE7Rme65VKkEoOZ4sug1S4=/fit-in/900x600/filters:no_upscale():strip_icc()/pic8647752.jpg)"
+img3: "![](https://cf.geekdo-images.com/PbVBZRFjQ6NnVIWjlx3moA__imagepage/img/Ty7AQdHaeWQ_wO4BDh5Fh_4dx4A=/fit-in/900x600/filters:no_upscale():strip_icc()/pic8652837.png)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

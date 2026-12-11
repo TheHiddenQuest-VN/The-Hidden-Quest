@@ -3,8 +3,19 @@ publish: true
 title: "Marvel Villainous: Mischief And Malice"
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:43.973Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: villainous
+cover-img: "![](https://cf.geekdo-images.com/YXb5p2v36MYlMcamIlpUrg__itemrep@2x/img/C0CvYmkDkEcKgzFnjGm0dSuevWQ=/fit-in/492x600/filters:strip_icc()/pic6183694.jpg)"
+img1: "![](https://cf.geekdo-images.com/ffkBualH8UR3oFq94oII3Q__imagepage/img/gs9B_3XeyOND4tg9b8noyegtw8A=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6232257.png)"
+img2: "![](https://cf.geekdo-images.com/qbjyl1d4OCSzNdJAe3zILA__imagepage@2x/img/A4YA1ffyXcaTyxapQMbzbtXDUA4=/fit-in/1800x1200/filters:strip_icc()/pic6717650.jpg)"
+img3: "![](https://cf.geekdo-images.com/DQEYglzorQIklgwLbUfgSQ__imagepage@2x/img/r0Hm1MhAAurbpr_OVk2u7xbbIs0=/fit-in/1800x1200/filters:strip_icc()/pic6545455.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

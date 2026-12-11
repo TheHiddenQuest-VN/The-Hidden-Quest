@@ -3,8 +3,19 @@ publish: true
 title: Shadow Hunter
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:17.779Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: shadowhunt
+cover-img: "![](https://cf.geekdo-images.com/_eXzp4yCWA4_b-VmFQf3IA__itemrep@2x/img/6g4a3vFsbFBcdhvCNKL4mSZ-_NU=/fit-in/492x600/filters:strip_icc()/pic1215982.jpg)"
+img1: "![](https://cf.geekdo-images.com/CRA7bMGaeNyvNFD8_rsiJg__imagepage/img/C1Kj3fnPPQNQgsdz-08ovjkkIOM=/fit-in/900x600/filters:no_upscale():strip_icc()/pic388485.jpg)"
+img2: "![](https://cf.geekdo-images.com/kQabWlSzoUveLqb2oYFG_A__imagepage/img/vyV09ML2eXjh5Ug_NB9URZc7LFY=/fit-in/900x600/filters:no_upscale():strip_icc()/pic384060.jpg)"
+img3: "![](https://cf.geekdo-images.com/NhdojZ7_IlORZBKrB_jO-g__imagepage/img/2ljv42tvUadaSe3fkHfkDIfcVt4=/fit-in/900x600/filters:no_upscale():strip_icc()/pic360910.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

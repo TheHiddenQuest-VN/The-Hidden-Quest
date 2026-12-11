@@ -3,8 +3,19 @@ publish: true
 title: "Dungeon Fighter: Second Edition"
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:00.729Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: dfighter
+cover-img: "![](https://cf.geekdo-images.com/ZuseUrDocxDQC-nXa6mKSA__itemrep/img/p06fzNfnakEojUR841ckvRD9Ldw=/fit-in/246x300/filters:strip_icc()/pic6685018.jpg)"
+img1: "![](https://cf.geekdo-images.com/EaOOP5DF8eSEgdQlGIpvZQ__imagepage/img/jwpaDjLdmN1BN4-hvCnShYvBbU0=/fit-in/900x600/filters:no_upscale():strip_icc()/pic7480279.jpg)"
+img2: "![](https://cf.geekdo-images.com/HkGD1_t4uYi0Orhz53q0VA__imagepage/img/zt9MFsMBUU8gXnCxtZwpAyhMxY0=/fit-in/900x600/filters:no_upscale():strip_icc()/pic7134893.jpg)"
+img3: "![](https://cf.geekdo-images.com/wnE5CMQDdGKazxbbb8bFVQ__imagepage/img/V1KrGy0Z2B3OVhmDzRD84vvn6Ro=/fit-in/900x600/filters:no_upscale():strip_icc()/pic7134891.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

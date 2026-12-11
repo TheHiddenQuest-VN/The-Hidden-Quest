@@ -3,8 +3,19 @@ publish: true
 title: Diamant
 created: 2026-12-11T12:27
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:30.826Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: diamant
+cover-img: "![](https://cf.geekdo-images.com/G7gR2mJRPosZmGahXFKFXA__itemrep@2x/img/5acZlLuXd4VXv3B96ng_bjGYsh4=/fit-in/492x600/filters:strip_icc()/pic7924444.jpg)"
+img1: "![](1diamant.png)"
+img2: "![](2diamant.png)"
+img3: "![](3diamant.png)"
+rulebook:
+level: 1
+player:
+duration:
+tags:
 ---
 
 

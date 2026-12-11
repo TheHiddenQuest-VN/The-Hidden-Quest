@@ -3,8 +3,19 @@ publish: true
 title: Clank! Catacombs
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:56.392Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: clank
+cover-img: "![](https://cf.geekdo-images.com/cCLn9Mvb7jRSaZzHeUXhoQ__itemrep@2x/img/FOaAHKf-n6jtbiQXiOplpHbQPDQ=/fit-in/492x600/filters:strip_icc()/pic6937913.jpg)"
+img1: "![](1clankcata.png)"
+img2: "![](2clankcata.png)"
+img3: "![](3clankcata.png)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

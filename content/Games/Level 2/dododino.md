@@ -3,8 +3,19 @@ publish: true
 title: Dodos Riding Dinos
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:00.733Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: dododino
+cover-img: "![](https://cf.geekdo-images.com/qqpMTyv4vy-q7qYpl0NLFA__itemrep@2x/img/er8EsHen3EAHK3wSaxtADGnfGtE=/fit-in/492x600/filters:strip_icc()/pic5182751.png)"
+img1: "![](https://cf.geekdo-images.com/ZiprhK9txrEidwD3T54fog__imagepage@2x/img/CLrGtv7Uu227-ItvjzVA1R945-A=/fit-in/1800x1200/filters:strip_icc()/pic7716195.jpg)"
+img2: "![](https://cf.geekdo-images.com/clYG3rbZepyWbdxKtVSbgw__imagepage@2x/img/z13IPYSh7aiMpn-56lZS2DuDs0o=/fit-in/1800x1200/filters:strip_icc()/pic7716199.jpg)"
+img3: "![](https://cf.geekdo-images.com/2ob-hRJv6XiWPChk9NVrgg__imagepage@2x/img/Z49mUZK8K80HDiF1gGfYiqQ0j-4=/fit-in/1800x1200/filters:strip_icc()/pic7716197.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

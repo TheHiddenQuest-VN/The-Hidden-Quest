@@ -3,8 +3,19 @@ publish: true
 title: "Disney Villainous: The Worst Takes It All"
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:35.878Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: villainous
+cover-img: "![](https://cf.geekdo-images.com/7Ej5V5Dq92QdvVFvISfl_A__itemrep@2x/img/ht9-6jbd9IhMFW5GjGEzCO1dvKY=/fit-in/492x600/filters:strip_icc()/pic4216110.jpg)"
+img1: "![](https://cf.geekdo-images.com/d9rtYakTZ7ktj99MbAJaXg__imagepage/img/3dB-rwhqIQLR41b2qpCXbXNsdmA=/fit-in/900x600/filters:no_upscale():strip_icc()/pic4216112.png)"
+img2: "![](https://cf.geekdo-images.com/GhMbV7yXRKZAWhwGAIhfZA__imagepage@2x/img/CIBsXJnuq1qttrYxafbjQpWBvYo=/fit-in/1800x1200/filters:strip_icc()/pic4419610.jpg)"
+img3: "![](https://cf.geekdo-images.com/uMNYujXIw1lLNKhKcBfKZw__imagepage@2x/img/ozijwOBVQMdzZhRspn1WZ3A0bAk=/fit-in/1800x1200/filters:strip_icc()/pic4243176.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

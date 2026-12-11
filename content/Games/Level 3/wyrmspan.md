@@ -3,8 +3,19 @@ publish: true
 title: Wyrmspan
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:50.274Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: wyrmspan
+cover-img: "![](https://cf.geekdo-images.com/cNc-FMsYo-mcRTGaXV2qcQ__itemrep@2x/img/tUDQ5mOWT2gD4jYb5xSfeOsJ7zQ=/fit-in/492x600/filters:strip_icc()/pic8894992.jpg)"
+img1: "![](1wyrmspan.png)"
+img2: "![](2wyrmspan.png)"
+img3: "![](3wyrmspan.png)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

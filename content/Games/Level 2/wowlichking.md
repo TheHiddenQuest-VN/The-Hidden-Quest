@@ -3,8 +3,19 @@ publish: true
 title: "World of Warcraft: Wrath of the Lich King"
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:27.642Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: pandemic
+cover-img: "![](https://cf.geekdo-images.com/uPTmPhITLCudIujyEwqkzg__itemrep@2x/img/tnNm1WrRKbnhUDJ9VNpj0DHX6Ss=/fit-in/492x600/filters:strip_icc()/pic6303509.jpg)"
+img1: "![](1wowlichking.png)"
+img2: "![](2wowlichking.png)"
+img3: "![](3wowlichking.png)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

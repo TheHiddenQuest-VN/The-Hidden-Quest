@@ -3,8 +3,19 @@ publish: true
 title: Everdell Farshore
 created: 2026-12-11T12:29
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:35.887Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: everdell
+cover-img: "![](https://cf.geekdo-images.com/JDXU1SebJFXBsP4qT79oYg__itemrep/img/908HVjv6UoFjj79LPmDnF1clRls=/fit-in/246x300/filters:strip_icc()/pic7605937.png)"
+img1: "![](https://cf.geekdo-images.com/EOj2XGT6SryLcV7Mhwnj-w__imagepage/img/MInjuhs3DX623BSnl-rYam5PbiM=/fit-in/900x600/filters:no_upscale():strip_icc()/pic7615473.jpg)"
+img2: "![](https://cf.geekdo-images.com/h8HUeH8xIYnOBzfPp9oSMQ__imagepage/img/wyb4X-XjWjtCgIQAscTMgvIU5TM=/fit-in/900x600/filters:no_upscale():strip_icc()/pic7713078.jpg)"
+img3: "![](https://cf.geekdo-images.com/EIGLIKHJslUZplgnnR-Bew__imagepage/img/P3M-0s-jhBwqGk2KfsyVS4WoL_E=/fit-in/900x600/filters:no_upscale():strip_icc()/pic7713076.jpg)"
+rulebook:
+level: 3
+player:
+duration:
+tags:
 ---
 
 

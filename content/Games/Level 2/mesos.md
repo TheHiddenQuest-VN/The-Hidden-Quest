@@ -3,8 +3,19 @@ publish: true
 title: Mesos
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:09.424Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: mesos
+cover-img: "![](https://cf.geekdo-images.com/WxsVuNlSI3fpXsdMfXn7Cw__itemrep@2x/img/ZzOBCVLy315li6AywO-n674f9qg=/fit-in/492x600/filters:strip_icc()/pic8034813.png)"
+img1: "![](https://cf.geekdo-images.com/LBuedppSBmsPnQboS4xJ9w__imagepage@2x/img/IvAZtdzi15cDK9AWdW-rP7dqIO0=/fit-in/1800x1200/filters:strip_icc()/pic8454589.jpg)"
+img2: "![](https://cf.geekdo-images.com/u3PvIaVZUincIRpkps9M_Q__imagepage@2x/img/rMDGMGmThOucYuIAHj1bGxRsghU=/fit-in/1800x1200/filters:strip_icc()/pic8493644.jpg)"
+img3: "![](https://cf.geekdo-images.com/DEvyWf1sBeeDXzQeGxgd1Q__imagepage@2x/img/R_uGQG89nLiAJpusCaTefTfoKZk=/fit-in/1800x1200/filters:strip_icc()/pic8493650.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

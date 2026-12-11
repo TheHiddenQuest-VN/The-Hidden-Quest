@@ -3,8 +3,19 @@ publish: true
 title: "Unmatched: For King And Country"
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:24.202Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: unmatch
+cover-img: "![](https://cf.geekdo-images.com/g4M_mRTZooBmPq7z97M-jg__itemrep@2x/img/S3VThhVt8UAnsHRDKLpPoH14V3I=/fit-in/492x600/filters:strip_icc()/pic7091998.jpg)"
+img1: "![](https://cf.geekdo-images.com/3v7uK31A08Jaz3JEZ31R4A__imagepage@2x/img/brsjANN87WCPpo5ic_giVgqTQBs=/fit-in/1800x1200/filters:strip_icc()/pic8968776.jpg)"
+img2: "![](https://cf.geekdo-images.com/xZq85AGWsCEXsUVmjt2oRA__imagepage@2x/img/U24HShobmxcOo7RB6GpH99iY3Tg=/fit-in/1800x1200/filters:strip_icc()/pic9481582.jpg)"
+img3: "![](https://cf.geekdo-images.com/NxWhPnHUC1sBqiSyvthaXg__imagepage@2x/img/kpVNnaQCcC4lCH6oFwj_0JekT7Q=/fit-in/1800x1200/filters:strip_icc()/pic7481974.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

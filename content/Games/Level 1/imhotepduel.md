@@ -3,8 +3,19 @@ publish: true
 title: "Imhotep: The Duel"
 created: 2026-12-11T12:27
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:36.708Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: imhotep
+cover-img: "![](https://cf.geekdo-images.com/EZ_6hP3PPQxF8oEkOZ1qng__itemrep@2x/img/8McAKwExwHxls0M9PyGQiE_CSw8=/fit-in/492x600/filters:strip_icc()/pic4597146.jpg)"
+img1: "![](https://cf.geekdo-images.com/J5geDuFsUCZTL_gNFWZiCw__imagepage@2x/img/Iq7wUKazOKdJqL0a_B8ABkkmkDI=/fit-in/1800x1200/filters:strip_icc()/pic4414006.jpg)"
+img2: "![](https://cf.geekdo-images.com/SbDdopND1gKCnl5OmfQzjA__imagepage@2x/img/iBFXASkDWKp0kYXLsr_LVT-W3tA=/fit-in/1800x1200/filters:strip_icc()/pic4414007.jpg)"
+img3: "![](https://cf.geekdo-images.com/ICxtZ9Y5GG0KD1BTIbMwsw__imagepage@2x/img/JrVwegnMhaTLm_eEjG9ICBfSkXk=/fit-in/1800x1200/filters:strip_icc()/pic4953883.jpg)"
+rulebook:
+level: 1
+player:
+duration:
+tags:
 ---
 
 

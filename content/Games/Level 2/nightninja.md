@@ -3,8 +3,19 @@ publish: true
 title: Night Of The Ninja
 created: 2026-12-11T12:28
 modified: 2026-12-11T13:26
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:24:11.383Z
+cssclasses: clear-hr
+updated: 2026-12-11T13:26
+series: nightninja
+cover-img: "![](https://cf.geekdo-images.com/pa0kO7-PZkfuqEAvX384oQ__itemrep@2x/img/X06cLNtbaCXi5fJUN23xKhI04TE=/fit-in/492x600/filters:strip_icc()/pic5426946.jpg)"
+img1: "![](https://cf.geekdo-images.com/wcTwwkcPDJXR1nwwdypETA__imagepage/img/2PJxtfO57VhxLRwyrtVMrW_Bup8=/fit-in/900x600/filters:no_upscale():strip_icc()/pic5426904.jpg)"
+img2: "![](https://cf.geekdo-images.com/sudBJktVWPhTK5L_zrUNKQ__imagepage/img/qXAPiK3RYeiT0EElfTQgNTtF_30=/fit-in/900x600/filters:no_upscale():strip_icc()/pic5426905.jpg)"
+img3: "![](https://cf.geekdo-images.com/6NINPBzx52RYSc3sDW0fQA__imagepage/img/rvoq3QnWWhixUahwR3CogWHfMPc=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6352641.jpg)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 

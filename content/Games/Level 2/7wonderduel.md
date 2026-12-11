@@ -3,8 +3,19 @@ publish: true
 title: 7 Wonders Duel
 created: 2026-12-11T12:28
 modified: 2026-12-11T14:15
-cssclasses:
-  - clear-hr
+published: 2026-12-11T07:23:49.199Z
+cssclasses: clear-hr
+updated: 2026-12-11T14:15
+series: 7wonder
+cover-img: "![](https://cf.geekdo-images.com/zdagMskTF7wJBPjX74XsRw__itemrep@2x/img/MfMm8FX7KX0xxieQowGXpPfJlh4=/fit-in/492x600/filters:strip_icc()/pic2576399.jpg)"
+img1: "![](17wonderduel.png)"
+img2: "![](27wonderduel.png)"
+img3: "![](37wonderduel.png)"
+rulebook:
+level: 2
+player:
+duration:
+tags:
 ---
 
 
