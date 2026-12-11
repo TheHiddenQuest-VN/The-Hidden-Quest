@@ -31,13 +31,13 @@ cssclasses:
 >
 
 >[!blank|center]
->- ![](15minD.png)
+>- ![](z-attachment/game/5-min-Dungeon/15MinD.png)
 >
 >
->- ![](25minD.png)
+>- ![](z-attachment/game/5-min-Dungeon/25MinD.png)
 >
 >
->- ![](35minD.png)
+>- ![](z-attachment/game/5-min-Dungeon/35MinD.png)
 >
 
 ---

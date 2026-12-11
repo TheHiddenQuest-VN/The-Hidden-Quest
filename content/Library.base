@@ -1,0 +1,33 @@
+filters:
+  and:
+    - file.inFolder("Games")
+views:
+  - type: table
+    name: View
+    groupBy:
+      property: publish
+      direction: ASC
+    order:
+      - publish
+      - file.name
+      - title
+      - series
+      - player
+      - duration
+      - cover-img
+      - img1
+      - img2
+      - img3
+      - tags
+    sort:
+      - property: file.name
+        direction: ASC
+    image: note.cover-img
+    imageFit: contain
+    indentProperties: true
+    markers: number
+    columnSize:
+      note.cover-img: 105
+      note.img1: 94
+      note.img2: 79
+      note.img3: 71
