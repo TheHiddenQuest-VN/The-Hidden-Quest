@@ -40,4 +40,5 @@ views:
       - player
       - duration
       - tags
+      - cover-img
     image: note.cover-img
