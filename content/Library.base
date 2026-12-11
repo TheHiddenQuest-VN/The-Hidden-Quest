@@ -31,3 +31,14 @@ views:
       note.img1: 94
       note.img2: 79
       note.img3: 71
+  - type: cards
+    name: View 2
+    groupBy:
+      property: level
+      direction: ASC
+    order:
+      - title
+      - player
+      - duration
+      - tags
+    image: note.cover-img
