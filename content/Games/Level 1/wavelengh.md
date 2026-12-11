@@ -2,7 +2,7 @@
 publish: true
 title: Wavelength
 created: 2026-12-11T12:27
-modified: 2026-12-11T13:12
+modified: 2026-12-11T13:26
 cssclasses:
   - clear-hr
 ---
